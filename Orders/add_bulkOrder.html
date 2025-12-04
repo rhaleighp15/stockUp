@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Order</title>
+    <link rel="stylesheet" href="add_bulkOrder.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        .button-container button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        .loading {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            border: 4px solid transparent;
+            border-top: 4px solid #3498db;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar" id="navbar">
+        <h2>Menu</h2>
+        <a href="../Dashboard/Dashboard.php"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+        <a href="../Supplier/supplier.css"><i class="fas fa-box"></i> Items</a>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'productsDropdown')">
+                <i class="fas fa-shopping-cart"></i> Purchase Orders
+            </a>
+            <div class="dropdown-content" id="productsDropdown">
+                <a href="../Products/products.html">View Purchase Orders</a>
+                <a href="../Products/add_prod.html">Add Purchase Orders</a>
+                <a href="../Products/editproduct.html">Edit Purchase Orders</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'ordersDropdown')">
+                <i class="fas fa-cash-register"></i> Sales Orders
+            </a>
+            <div class="dropdown-content" id="ordersDropdown">
+                <a href="../Orders/orders.html">View Sales Orders</a>
+                <a href="../Orders/add_order.html">Add Sales Orders</a>
+                <a href="../Orders/editOrder.html">Edit Sales Orders</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'supplierDropdown')">
+                <i class="fas fa-industry"></i> Suppliers
+            </a>
+            <div class="dropdown-content" id="supplierDropdown">
+                <a href="../Supplier/supplier.php">Supplier List</a>
+                <a href="../Supplier/tracking.html">Tracking Purchase Orders</a>
+                <a href="../Supplier/register_supplier.php">Register Supplier</a>
+            </div>
+        </div>
+        
+        
+        <a href="../Logout/logout.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </div>
+
+    <div class="main-content" id="main-content">
+        <div class="container">
+            <h2>Sales Order Form</h2>
+            <form id="salesOrderForm">
+                <h3>Customer Details</h3>
+                <table class="customer-details">
+                    <thead>
+                        <tr>
+                            <th>Customer Name</th>
+                            <th>Customer Email</th>
+                        </tr>
+                    </thead>
+                    <tbody id="customerDetailsBody"></tbody>
+                </table>
+
+                <h4>Order Details</h4>
+                <table class="order-details">
+                    <thead>
+                        <tr>
+                            <th>Product ID</th>
+                            <th>Product Name</th>
+                            <th>Order Quantity</th>
+                            <th>Selling Price</th>
+                            <th>Total Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orderDetailsBody"></tbody>
+                </table>
+
+                <div class="total-amount">
+                    Total Order Amount: <span id="totalAmount">0.00</span>
+                </div>
+
+                <div class="button-container">
+                    <button type="button" onclick="submitOrder()">Submit Sales Order</button>
+                    <button type="button" onclick="window.history.back()">Cancel</button>
+                </div>
+
+                <input type="hidden" id="customerName" name="customerName">
+                <input type="hidden" id="customerEmail" name="customerEmail">
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function getQueryParams() {
+            const params = {};
+            const queryString = window.location.search.substring(1);
+            const regex = /([^&=]+)=([^&]*)/g;
+            let match;
+            while ((match = regex.exec(queryString))) {
+                params[decodeURIComponent(match[1])] = decodeURIComponent(match[2]).replace(/\+/g, ' ');
+            }
+            return params;
+        }
+
+        function updateTotalAmount() {
+            let totalAmount = 0;
+            const orderRows = document.querySelectorAll('#orderDetailsBody tr');
+            orderRows.forEach(row => {
+                const quantity = parseFloat(row.querySelector('.order-quantity').value) || 0;
+                const price = parseFloat(row.querySelector('.selling-price').value) || 0;
+                const rowTotal = quantity * price;
+
+                totalAmount += rowTotal;
+                row.querySelector('.row-total').innerText = rowTotal.toFixed(2);
+            });
+            document.getElementById('totalAmount').innerText = totalAmount.toFixed(2);
+        }
+
+        function populateOrderDetails(orders) {
+            const orderDetailsBody = document.getElementById('orderDetailsBody');
+            orders.forEach(order => {
+                const orderRow = document.createElement('tr');
+                orderRow.innerHTML = `
+                    <td>${order.prodId}</td>
+                    <td>${order.productName}</td>
+                    <td><input type="number" class="order-quantity" value="${order.orderQuantity}" min="1"></td>
+                    <td><input type="number" class="selling-price" value="${order.sellingPrice}" step="0.01"></td>
+                    <td class="row-total">0.00</td>
+                `;
+                orderDetailsBody.appendChild(orderRow);
+            });
+
+            document.querySelectorAll('.order-quantity, .selling-price').forEach(input => {
+                input.addEventListener('input', updateTotalAmount);
+            });
+
+            updateTotalAmount();
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+    const params = getQueryParams();
+    const orders = params.orders ? JSON.parse(decodeURIComponent(params.orders)) : [];
+
+    if (params.customerName && params.customerEmail) {
+        const decodedName = decodeURIComponent(params.customerName); // Decode customer name
+        const decodedEmail = decodeURIComponent(params.customerEmail); // Decode customer email
+        document.getElementById("customerName").value = decodedName || '';
+        document.getElementById("customerEmail").value = decodedEmail || '';
+
+        const customerRow = document.createElement("tr");
+        customerRow.innerHTML = `<td>${decodedName}</td><td>${decodedEmail}</td>`;
+        document.getElementById("customerDetailsBody").appendChild(customerRow);
+    }
+
+    populateOrderDetails(orders);
+});
+
+
+        function toggleLoading(isLoading) {
+            const submitButton = document.querySelector('.button-container button');
+            submitButton.disabled = isLoading;
+            submitButton.innerHTML = isLoading ? "Submitting <span class='loading'></span>" : "Submit Sales Order";
+        }
+
+        function validateOrderData() {
+            const orderRows = document.querySelectorAll('#orderDetailsBody tr');
+            for (let row of orderRows) {
+                const orderQuantity = parseInt(row.querySelector('.order-quantity').value);
+                const sellingPrice = parseFloat(row.querySelector('.selling-price').value);
+                
+                if (isNaN(orderQuantity) || orderQuantity <= 0) {
+                    alert("Please enter a valid order quantity.");
+                    return false;
+                }
+
+                if (isNaN(sellingPrice) || sellingPrice <= 0) {
+                    alert("Please enter a valid selling price.");
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        function submitOrder() {
+            if (!validateOrderData()) {
+                return;
+            }
+
+            const orders = [];
+            const orderRows = document.querySelectorAll('#orderDetailsBody tr');
+
+            orderRows.forEach(row => {
+                const prodId = row.cells[0].innerText.trim();
+                const productName = row.cells[1].innerText.trim();
+                const orderQuantity = parseInt(row.querySelector('.order-quantity').value);
+                const sellingPrice = parseFloat(row.querySelector('.selling-price').value);
+                const orderStocks = orderQuantity > 0 ? 'In Stock' : 'Out of Stock';
+
+                orders.push({
+                    userId: 11, // Assuming userId is 11 for now, replace with real session logic
+                    prodId,
+                    productName,
+                    orderQuantity,
+                    sellingPrice,
+                    orderStocks
+                });
+            });
+
+            const customerName = document.getElementById('customerName').value.trim();
+            const customerEmail = document.getElementById('customerEmail').value.trim();
+
+            if (!customerName || !customerEmail || orders.length === 0) {
+                alert("Please fill in all fields before submitting.");
+                return;
+            }
+
+            const orderData = { customerName, customerEmail, orders };
+
+            toggleLoading(true);
+
+            fetch('submit_sales_order.php', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(orderData)
+            })
+            .then(response => response.json())
+            .then(data => {
+                toggleLoading(false);
+                alert(data.message);
+                if (data.message === "Orders saved successfully") {
+                    window.location.href = 'orders.html';  // Redirect after success
+                }
+            })
+            .catch(error => {
+                toggleLoading(false);
+                console.error('Error:', error);
+                alert("An error occurred while submitting the order. Please try again.");
+            });
+        }
+
+        const navbar = document.getElementById('navbar');
+        const hoverArea = document.getElementById('hover-area');
+        const mainContent = document.getElementById('main-content');
+
+        hoverArea.addEventListener('mouseenter', () => {
+            navbar.style.marginLeft = '0';
+            mainContent.style.marginLeft = '240px';
+        });
+
+        hoverArea.addEventListener('mouseleave', () => {
+            if (!navbar.matches(':hover')) {
+                navbar.style.marginLeft = '-220px';
+                mainContent.style.marginLeft = '20px';
+            }
+        });
+
+        navbar.addEventListener('mouseenter', () => {
+            navbar.style.marginLeft = '0';
+            mainContent.style.marginLeft = '240px';
+        });
+
+        navbar.addEventListener('mouseleave', () => {
+            navbar.style.marginLeft = '-220px';
+            mainContent.style.marginLeft = '20px';
+        });
+    </script>
+</body>
+</html>

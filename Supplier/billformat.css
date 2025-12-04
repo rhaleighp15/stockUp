@@ -1,0 +1,174 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+.main-content {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    text-transform: uppercase;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.invoice-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 15px;
+}
+
+.invoice-header .company-info,
+.invoice-header .po-info {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.invoice-header .po-info {
+    text-align: right;
+}
+
+/* Product Table Styling */
+table {
+    width: 100%;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+table thead {
+    background-color: #3D52A0; /* Header background color */
+    color: #ffffff; /* Header text color */
+    text-align: left;
+}
+
+table th, table td {
+    padding: 12px 10px;
+    border: 1px solid #ddd;
+}
+
+table th {
+    text-transform: uppercase;
+    text-align: center; 
+    letter-spacing: 1px;
+}
+
+table tbody tr:nth-child(odd) {
+    background-color: #f9f9f9; /* Light gray for alternating rows */
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+table tbody tr:hover {
+    background-color: #eef1ff; /* Light blue hover effect */
+}
+
+table td {
+    text-align: center;
+}
+
+table th, .grand-total p {
+    font-weight: bold;
+}
+
+/* Grand Total Styling */
+.grand-total {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: right;
+    margin-top: 20px;
+    color: #000000; /* Grand total text color */
+}
+
+
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.buttons button {
+    padding: 10px 20px;
+    font-size: 14px;
+    margin: 5px;
+    cursor: pointer;
+    border: none;
+    background-color: #3D52A0;
+    color: white;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.buttons button:hover {
+    background-color: #7091E6;
+}
+/* Company Name Styling */
+.company-name {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.company-name h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #3D52A0; /* Company color */
+    text-transform: uppercase;
+}
+
+
+/* Hide the buttons on print */
+@media print {
+    /* Hide buttons during print */
+    .buttons {
+        display: none;
+    }
+
+    table thead th {
+        color: #ffffff !important; /* Text color */
+        background-color: #3D52A0 !important; /* Header color */
+        -webkit-print-color-adjust: exact; /* Enforces color in print */
+        box-shadow: 0px 0px 0px 1000px #3D52A0 inset !important; /* Force solid color */
+    }
+
+    table tbody tr:nth-child(odd) {
+        background-color: #f9f9f9 !important; /* Alternate row background */
+        box-shadow: 0px 0px 0px 1000px #f9f9f9 inset !important;
+    }
+
+    table tbody tr:nth-child(even) {
+        background-color: #ffffff !important;
+        box-shadow: 0px 0px 0px 1000px #ffffff inset !important;
+    }
+    
+    /* Table styles for print */
+    table thead {
+        background-color: #3D52A0 !important;
+        color: #ffffff !important;
+    }
+
+    table tbody tr:nth-child(odd) {
+        background-color: #f9f9f9 !important;
+    }
+
+    table tbody tr:nth-child(even) {
+        background-color: #ffffff !important;
+    }
+
+    .grand-total {
+        color: #3D52A0 !important;
+    }
+}

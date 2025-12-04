@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management Dashboard</title>
+    <link rel="stylesheet" href="add_prod.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+    <div class="navbar" id="navbar">
+        <h2>Menu</h2>
+        <a href="../Dashboard/Dashboard.php"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+        <a href="../Items/items.html"><i class="fas fa-box"></i> Items</a>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'productsDropdown')">
+                <i class="fas fa-shopping-cart"></i> Purchase Orders
+            </a>
+            <div class="dropdown-content" id="productsDropdown">
+                <a href="../Products/products.html">View Purchase Orders</a>
+                <a href="../Products/add_prod.html">Add Purchase Orders</a>
+                <a href="../Products/editproduct.html">Edit Purchase Orders</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'ordersDropdown')">
+                <i class="fas fa-cash-register"></i> Sales Orders
+            </a>
+            <div class="dropdown-content" id="ordersDropdown">
+                <a href="../Orders/orders.html">View Sales Orders</a>
+                <a href="../Orders/add_order.html">Add Sales Orders</a>
+                <a href="../Orders/editOrder.html">Edit Sales Orders</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'supplierDropdown')">
+                <i class="fas fa-industry"></i> Suppliers
+            </a>
+            <div class="dropdown-content" id="supplierDropdown">
+                <a href="../Supplier/supplier.php">Supplier List</a>
+                <a href="../Supplier/tracking.html">Tracking Purchase Orders</a>
+                <a href="../Supplier/register_supplier.php">Register Supplier</a>
+            </div>
+        </div>
+        
+        <a href="../Logout/logout.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </div>
+
+    <div class="hover-area" id="hover-area"></div>
+
+    <div class="main-content" id="main-content">
+        <div class="card">
+            <h2>Add Products</h2>
+            <p>Your one-stop solution for managing inventory efficiently.</p>
+
+            <div class="button-container">
+                <div class="search-container">
+                    <input type="text" placeholder="Search products..." id="search-bar" aria-label="Search products" oninput="searchProducts()"">
+                </div>
+                <input type="file" id="csv-file-input-products" accept=".csv" style="display: none;" onchange="importCSV(event, 'products')">
+                <button class="button" onclick="document.getElementById('csv-file-input-products').click()">Import Data</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product Name</th>
+                        <th>Selling Price</th>
+                        <th>Unit Cost</th>
+                        <th>Product Quantity</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="product-table-body">
+                </tbody>
+            </table>
+
+            <div class="button-container">
+                <button class="button" onclick="addProductRow()">Add Product</button>
+                <button class="button" onclick="saveProducts()">Save</button>
+                <button class="button" onclick="seeProducts()">See Products</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 StockUp Inventory Management System. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const hoverArea = document.getElementById('hover-area');
+        const mainContent = document.getElementById('main-content');
+
+        hoverArea.addEventListener('mouseenter', () => {
+            navbar.style.marginLeft = '0';
+            mainContent.style.marginLeft = '240px';
+        });
+
+        hoverArea.addEventListener('mouseleave', () => {
+            if (!navbar.matches(':hover')) {
+                navbar.style.marginLeft = '-220px';
+                mainContent.style.marginLeft = '20px';
+            }
+        });
+
+        navbar.addEventListener('mouseenter', () => {
+            navbar.style.marginLeft = '0';
+            mainContent.style.marginLeft = '240px';
+        });
+
+        navbar.addEventListener('mouseleave', () => {
+            navbar.style.marginLeft = '-220px';
+            mainContent.style.marginLeft = '20px';
+        });
+
+        function toggleDropdown(event, dropdownId) {
+    event.preventDefault(); // Prevent default anchor click behavior
+    const dropdown = document.getElementById(dropdownId);
+    const isActive = dropdown.style.display === 'block';
+
+    // Toggle the clicked dropdown
+    dropdown.style.display = isActive ? 'none' : 'block';
+}
+
+// Close dropdown only if clicking outside and not on any dropdown
+window.onclick = function (event) {
+    if (!event.target.matches('.dropdown-toggle') && 
+        !event.target.closest('.dropdown-content')) {
+        const dropdowns = document.querySelectorAll('.dropdown-content');
+        dropdowns.forEach(d => d.style.display = 'none');
+    }
+};
+
+function toggleDropdown(event, dropdownId) {
+    event.preventDefault(); // Prevent default anchor click behavior
+    const dropdown = document.getElementById(dropdownId);
+    const isActive = dropdown.style.display === 'block';
+
+    // Toggle the clicked dropdown
+    dropdown.style.display = isActive ? 'none' : 'block';
+}
+
+// Close dropdown only if clicking outside and not on any dropdown
+window.onclick = function (event) {
+    if (!event.target.matches('.dropdown-toggle') && 
+        !event.target.closest('.dropdown-content')) {
+        const dropdowns = document.querySelectorAll('.dropdown-content');
+        dropdowns.forEach(d => d.style.display = 'none');
+    }
+};
+
+
+
+        function addProductRow() {
+            const tableBody = document.getElementById("product-table-body");
+            const newRow = document.createElement("tr");
+            newRow.innerHTML = `
+                <td><input type="text" placeholder="Enter Product Name" required></td>
+                <td><input type="number" placeholder="Enter Selling Price" required min="0"></td>
+                <td><input type="number" placeholder="Enter Unit Cost" required min="0"></td>
+                <td><input type="number" placeholder="Enter quantity" required min="0"></td>
+                <td><button class="button" onclick="deleteRow(this)">Delete</button></td>
+            `;
+            tableBody.appendChild(newRow);
+        }
+
+        function deleteRow(button) {
+            const row = button.closest('tr');
+            row.remove();
+        }
+
+        function importCSV(event, type) {
+    const file = event.target.files[0];
+    if (!file) return;
+
+    const reader = new FileReader();
+    reader.onload = function (e) {
+        const text = e.target.result;
+        const rows = text.split('\n').map(row => row.trim()).filter(row => row); // Trim and remove empty rows
+        const tableBody = type === 'products' ? document.getElementById("product-table-body") : document.getElementById("order-table");
+
+        tableBody.innerHTML = '';
+
+        rows.slice(1).forEach((row, index) => {
+            const columns = row.split(',').map(col => col.trim());
+            
+            // Determine required column length
+            const requiredColumns = type === 'products' ? 4 : 4;
+
+            if (columns.length === requiredColumns) {
+                const newRow = document.createElement("tr");
+                if (type === 'products') {
+                    newRow.innerHTML = `
+                        <td><input type="text" value="${columns[0]}" required></td>
+                        <td><input type="number" value="${columns[1]}" required min="0"></td>
+                        <td><input type="number" value="${columns[2]}" required min="0"></td>
+                        <td><input type="number" value="${columns[3]}" required min="0"></td>
+                        <td><button class="button" onclick="deleteRow(this)">Delete</button></td>
+                    `;
+                } else {
+                    newRow.innerHTML = `
+                        <td><input type="text" value="${columns[0]}" required></td>
+                        <td><input type="text" value="${columns[1]}" required></td>
+                        <td><input type="number" value="${columns[2]}" required min="0"></td>
+                        <td><input type="number" step="0.01" value="${columns[3]}" required min="0"></td>
+                        <td><button class="button" onclick="deleteRow(this)">Delete</button></td>
+                    `;
+                }
+                tableBody.appendChild(newRow);
+            } else {
+                console.warn(`Invalid data format in row ${index + 1}: ${row}`);
+                alert(`Invalid data format in row ${index + 1}. Please check your CSV file.`);
+            }
+        });
+    };
+    reader.readAsText(file);
+}
+
+        function seeProducts() {
+            window.location.href = `../Products/products.html`;
+        }
+
+        function saveProducts() {
+            const table = document.getElementById('product-table-body');
+            const data = [];
+
+            Array.from(table.rows).forEach(row => {
+                const cells = Array.from(row.cells);
+                const prod_name = cells[0].firstElementChild.value.trim();
+                const selling_price = parseFloat(cells[1].firstElementChild.value);
+                const unit_cost = parseFloat(cells[2].firstElementChild.value);
+                const prod_quantity = parseInt(cells[3].firstElementChild.value, 10);
+
+                // Basic validation
+                if (prod_name && !isNaN(selling_price) && !isNaN(unit_cost) && !isNaN(prod_quantity)) {
+                    data.push({ prod_name, selling_price, unit_cost, prod_quantity });
+                } else {
+                    alert("Please fill in all fields correctly.");
+                }
+            });
+
+            if (data.length > 0) {
+                fetch('save_products.php', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(data),
+                })
+                .then(response => response.json())
+                .then(result => {
+                    alert(result.message);
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('An error occurred while saving data.');
+                });
+            }
+
+            if (orderQuantity > selectedProduct.prodQuantity) {
+        alert("Cannot order more than available stock.");
+        return;
+    }
+
+    // Send the order data to the server
+    fetch('update_stock.php', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+            prodId: selectedProduct.prodId,
+            orderQuantity: orderQuantity
+        })
+    })
+    .then(response => {
+        if (!response.ok) {
+            throw new Error('Network response was not ok');
+        }
+        return response.json();
+    })
+    .then(data => {
+        if (data.success) {
+            console.log(`Order confirmed for ${orderQuantity} of product ID: ${selectedProduct.prodId}`);
+            alert("Order confirmed successfully.");
+
+            // Find the product row in the table
+            const productRow = Array.from(document.querySelectorAll("tr")).find(row => {
+                const cell = row.querySelector("td:nth-child(4)"); // Product ID column
+                return cell && cell.innerText == selectedProduct.prodId; // Match the Product ID
+            });
+
+            // Update only the available stocks in the UI without modifying the quantity displayed
+            if (productRow) {
+                const availableStockCell = productRow.cells[6]; // Assuming available stock is in the 7th column (index 6)
+                availableStockCell.innerText = parseInt(availableStockCell.innerText) - orderQuantity; // Update available stock
+            }
+        } else {
+            alert("Failed to update stock: " + (data.message || 'Unknown error'));
+        }
+    })
+    .catch(error => {
+        console.error('Error updating stock:', error);
+        alert("An error occurred while updating stock.");
+    });
+        }
+
+        function searchProducts() {
+    const searchValue = document.getElementById("search-bar").value.toLowerCase(); // Get the search value and convert to lowercase
+    const tableBody = document.getElementById("product-table-body"); // Get the table body
+    const rows = tableBody.getElementsByTagName("tr"); // Get all rows in the table
+
+    // Loop through all table rows and hide those that don't match the search
+    for (let i = 0; i < rows.length; i++) {
+        const cells = rows[i].getElementsByTagName("td"); // Get all cells in the row
+        let rowContainsSearchValue = false;
+
+        // Check each cell for the search value
+        for (let j = 1; j < cells.length; j++) {
+            if (cells[j].innerText.toLowerCase().includes(searchValue)) {
+                rowContainsSearchValue = true;
+                break;
+            }
+        }
+
+        // Show or hide the row based on the search value
+        rows[i].style.display = rowContainsSearchValue ? "" : "none";
+    }
+}
+    </script>
+</body>
+
+</html>

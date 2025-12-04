@@ -1,0 +1,12 @@
+[18-Nov-2024 05:31:08 Europe/Berlin] save_orders.php script started
+[18-Nov-2024 05:31:08 Europe/Berlin] Database connection successful
+[18-Nov-2024 05:31:12 Europe/Berlin] save_orders.php script started
+[18-Nov-2024 05:31:12 Europe/Berlin] Database connection successful
+[18-Nov-2024 05:33:04 Europe/Berlin] save_orders.php script started
+[18-Nov-2024 05:33:04 Europe/Berlin] Database connection successful
+[18-Nov-2024 05:33:04 Europe/Berlin] PHP Warning:  Undefined variable $supplierAddress in C:\xampp\htdocs\BINGCHILLING\Supplier\purchase_order.php on line 197
+[18-Nov-2024 05:33:04 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\BINGCHILLING\Supplier\purchase_order.php on line 197
+[18-Nov-2024 05:33:04 Europe/Berlin] PHP Warning:  Undefined variable $supplierContactNo in C:\xampp\htdocs\BINGCHILLING\Supplier\purchase_order.php on line 198
+[18-Nov-2024 05:33:04 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\BINGCHILLING\Supplier\purchase_order.php on line 198
+[18-Nov-2024 05:33:04 Europe/Berlin] PHP Warning:  Undefined variable $supplierEmail in C:\xampp\htdocs\BINGCHILLING\Supplier\purchase_order.php on line 199
+[18-Nov-2024 05:33:04 Europe/Berlin] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\BINGCHILLING\Supplier\purchase_order.php on line 199

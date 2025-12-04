@@ -1,0 +1,51 @@
+body {
+    font-family: 'Roboto', Arial, sans-serif; /* Matches homepage font */
+    background: linear-gradient(to bottom, #3D52A0, #7091E6); /* Matches homepage gradient */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #fff; /* Default text color for the body */
+}
+
+.card {
+    background: white;
+    padding: 30px; /* Increased padding for better spacing */
+    border-radius: 10px; /* Slightly rounder for a modern design */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Matches homepage shadow style */
+    text-align: left; /* Align text to the left for consistency */
+    width: 400px; /* Wider card for better readability */
+}
+
+h2 {
+    font-size: 1.8rem; /* Slightly larger for emphasis */
+    color: #3D52A0; /* Matches homepage header color */
+    margin-bottom: 20px; /* Space below the heading */
+    text-align: center; /* Center the heading */
+}
+
+p {
+    margin: 15px 0; /* Adjust spacing for better readability */
+    color: #555; /* Darker color for contrast against white background */
+    line-height: 1.6; /* Improve line spacing for readability */
+    text-align: center; /* Justify text for a clean look */
+}
+
+.button {
+    display: block; /* Ensures button spans full width */
+    width: 100%; /* Full-width button for a modern look */
+    padding: 12px 0; /* Consistent button size with homepage */
+    background-color: #7091E6; /* Matches homepage button color */
+    border: none;
+    border-radius: 5px; /* Rounded corners for a cohesive style */
+    color: white;
+    font-size: 1rem; /* Consistent font size */
+    cursor: pointer;
+    transition: background 0.3s ease; /* Smooth hover transition */
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #3D52A0; /* Darker color on hover */
+}

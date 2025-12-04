@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders Management</title>
+    <link rel="stylesheet" href="../Products/prod.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+    <div class="navbar" id="navbar">
+        <h2>Menu</h2>
+        <a href="../Dashboard/Dashboard.php"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+        <a href="../Items/items.html"><i class="fas fa-box"></i> Items</a>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'productsDropdown')">
+                <i class="fas fa-shopping-cart"></i> Purchase Orders
+            </a>
+            <div class="dropdown-content" id="productsDropdown">
+                <a href="../Products/products.html">View Purchase Orders</a>
+                <a href="../Products/add_prod.html">Add Purchase Orders</a>
+                <a href="../Products/editproduct.html">Edit Purchase Orders</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'ordersDropdown')">
+                <i class="fas fa-cash-register"></i> Sales Orders
+            </a>
+            <div class="dropdown-content" id="ordersDropdown">
+                <a href="../Orders/orders.html">View Sales Orders</a>
+                <a href="../Orders/add_order.html">Add Sales Orders</a>
+                <a href="../Orders/editOrder.html">Edit Sales Orders</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'supplierDropdown')">
+                <i class="fas fa-industry"></i> Suppliers
+            </a>
+            <div class="dropdown-content" id="supplierDropdown">
+                <a href="../Supplier/supplier.php">Supplier List</a>
+                <a href="../Supplier/tracking.html">Tracking Purchase Orders</a>
+                <a href="../Supplier/register_supplier.php">Register Supplier</a>
+            </div>
+        </div>
+        
+        <a href="../Logout/logout.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </div>
+
+
+    <div class="hover-area" id="hover-area"></div>
+
+    <div class="main-content" id="main-content">
+        <div class="card">
+            <h2>Order Management</h2>
+            <p>Manage your orders efficiently.</p>
+
+            <div class="button-container">
+                <div class="search-container">
+                    <input type="text" placeholder="Search products..." id="search-bar" aria-label="Search products" oninput="searchProducts()"">
+                </div>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th><input type="checkbox" id="select-all" onclick="toggleSelectAll(this)"></th>
+                        <th>#</th>
+                        <th>User ID</th>
+                        <th>Customer Name</th>
+                        <th>Customer Email</th>
+                        <th>Order ID</th>
+                        <th>Product Name</th>
+                        <th>Quantity</th>
+                        <th>Selling Price</th>
+                        <th>Available Stocks</th>
+                        <th>Total Amount</th>
+                    </tr>
+                </thead>
+                <tbody id="order-table-body"></tbody>
+            </table>
+
+            <!-- Pagination and Controls -->
+            <div class="action-buttons-container">
+                <div class ="left-button-container">
+                    <button class="button" id="back-to-homepage-button" onclick="goToHomepage()">Back to Homepage</button>
+                </div>
+                <div class="button-container">
+                    <button class="button" id="bulk-delete-button" onclick="bulkDelete()">Delete Selected</button>
+                    <button class="button" id="export-button" onclick="exportOrders()">Export</button>
+                </div>
+            </div>
+
+            <div class="pagination" id="pagination">
+                <button class="button" id="prev-button" onclick="changePage(-1)">Previous</button>
+                <span id="page-info">Page 1</span>
+                <button class="button" id="next-button" onclick="changePage(1)">Next</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 StockUp Inventory Management System. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        function getQueryParams() {
+            const params = {};
+            const queryString = window.location.search.substring(1);
+            const regex = /([^&=]+)=([^&]*)/g;
+            let match;
+            while ((match = regex.exec(queryString))) {
+                params[decodeURIComponent(match[1])] = decodeURIComponent(match[2]).replace(/\+/g, ' ');
+            }
+            return params;
+        }
+        
+        let currentPage = 1;
+        const pageSize = 20;
+        let totalOrders = 0;
+
+        function editOrder(id) {
+            window.location.href = `edit_orders.php?order_ID=${id}`;
+        }
+
+        function populateOrderTable(orders) {
+    const tableBody = document.getElementById("order-table-body");
+    tableBody.innerHTML = ""; 
+    orders.forEach((order, index) => {
+        const newRow = document.createElement("tr");
+        newRow.innerHTML = `
+            <td><input type="checkbox" class="order-checkbox" value="${order.order_ID}"></td>
+            <td>${(currentPage - 1) * pageSize + index + 1}</td>
+            <td>${order.userId}</td>
+            <td>${order.customerName}</td>
+            <td>${order.customerEmail}</td>
+            <td>${order.order_ID}</td>
+            <td>${decodeURIComponent(order.prod_name)}</td>
+            <td>${order.order_quantity}</td>
+            <td>${order.selling_price}</td>
+            <td>${order.available_stocks}</td>
+            <td>${order.total_amount}</td>
+        `;
+        tableBody.appendChild(newRow);
+    });
+}
+
+
+        document.addEventListener("DOMContentLoaded", function () {
+            fetchOrders(currentPage);
+
+            function fetchOrders(page) {
+                fetch(`fetch_data.php?page=${page}&size=${pageSize}`)
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.products) {
+                            totalOrders = data.total;
+                            populateOrderTable(data.products);
+                            updatePagination();
+                        } else {
+                            alert(data.message);
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Error fetching data:', error);
+                    });
+            }
+
+            function updatePagination() {
+                const totalPages = Math.ceil(totalOrders / pageSize);
+                document.getElementById("page-info").innerText = `Page ${currentPage}`;
+                document.getElementById("prev-button").disabled = currentPage === 1;
+                document.getElementById("next-button").disabled = currentPage === totalPages;
+            }
+
+            window.changePage = function (direction) {
+                const totalPages = Math.ceil(totalOrders / pageSize);
+                currentPage += direction;
+                currentPage = Math.max(1, Math.min(currentPage, totalPages));
+                fetchOrders(currentPage);
+            };
+        });
+
+        function goToHomepage() {
+            window.location.href = '../Overview/homepage.html';
+        }
+
+        function toggleSelectAll(selectAllCheckbox) {
+            const checkboxes = document.querySelectorAll('.order-checkbox');
+            checkboxes.forEach(checkbox => {
+                checkbox.checked = selectAllCheckbox.checked;
+            });
+        }
+        
+        function bulkDelete() {
+            const selectedCheckboxes = document.querySelectorAll('.order-checkbox:checked');
+            const selectedIds = Array.from(selectedCheckboxes).map(checkbox => checkbox.value);
+
+            if (selectedIds.length === 0) {
+                alert("Please select at least one order to delete.");
+                return;
+            }
+
+            const confirmation = confirm("Are you sure you want to delete the selected orders?");
+            if (confirmation) {
+                fetch('bulk_delete.php', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ ids: selectedIds })
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        alert("Orders deleted successfully.");
+                        location.reload();
+                    } else {
+                        alert(data.message || "Failed to delete orders.");
+                    }
+                })
+                .catch(error => {
+                    console.error('Error deleting orders:', error);
+                });
+            }
+        }
+
+        function exportOrders() {
+    fetch(`fetch_data.php?page=1&size=1000`)
+        .then(response => response.json())
+        .then(data => {
+            if (data.products && data.products.length > 0) {
+                // Updated headers
+                const headers = "User ID,Customer Name,Customer Email,Order ID,Product Name,Quantity,Selling Price,Available Stocks,Total Amount\n";
+                
+                // Updated CSV rows
+                const csvContent = data.products.map(order => {
+                    const totalAmount = order.order_quantity * order.selling_price; // Calculate total amount
+                    return `${order.userId},${order.customerName},${order.customerEmail},${order.order_ID},${order.prod_name},${order.order_quantity},${order.selling_price},${order.available_stocks},${totalAmount}`;
+                }).join("\n");
+
+                // Generate and download CSV
+                const fullCsvContent = "data:text/csv;charset=utf-8," + headers + csvContent;
+                const encodedUri = encodeURI(fullCsvContent);
+                const link = document.createElement("a");
+                link.setAttribute("href", encodedUri);
+                link.setAttribute("download", "orders.csv");
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+            } else {
+                alert("No orders to export.");
+            }
+        })
+        .catch(error => {
+            console.error('Error exporting data:', error);
+        });
+}
+
+        const navbar = document.getElementById('navbar');
+        const hoverArea = document.getElementById('hover-area');
+        const mainContent = document.getElementById('main-content');
+        
+        function toggleDropdown(event, dropdownId) {
+    event.preventDefault(); // Prevent default anchor click behavior
+    const dropdown = document.getElementById(dropdownId);
+    const isActive = dropdown.style.display === 'block';
+
+    // Toggle the clicked dropdown
+    dropdown.style.display = isActive ? 'none' : 'block';
+}
+
+// Close dropdown only if clicking outside and not on any dropdown
+window.onclick = function (event) {
+    if (!event.target.matches('.dropdown-toggle') && 
+        !event.target.closest('.dropdown-content')) {
+        const dropdowns = document.querySelectorAll('.dropdown-content');
+        dropdowns.forEach(d => d.style.display = 'none');
+    }
+};
+
+        hoverArea.addEventListener('mouseenter', () => {
+            navbar.style.marginLeft = '0';
+            mainContent.style.marginLeft = '240px';
+        });
+
+        hoverArea.addEventListener('mouseleave', () => {
+            if (!navbar.matches(':hover')) {
+                navbar.style.marginLeft = '-220px';
+                mainContent.style.marginLeft = '20px';
+            }
+        });
+
+        navbar.addEventListener('mouseenter', () => {
+            navbar.style.marginLeft = '0';
+            mainContent.style.marginLeft = '240px';
+        });
+
+        navbar.addEventListener('mouseleave', () => {
+            navbar.style.marginLeft = '-220px';
+            mainContent.style.marginLeft = '20px';
+        });
+
+        function searchProducts() {
+    const searchValue = document.getElementById("search-bar").value.toLowerCase(); // Get the search value and convert to lowercase
+    const tableBody = document.getElementById("order-table-body"); // Get the table body
+    const rows = tableBody.getElementsByTagName("tr"); // Get all rows in the table
+
+    // Loop through all table rows and hide those that don't match the search
+    for (let i = 0; i < rows.length; i++) {
+        const cells = rows[i].getElementsByTagName("td"); // Get all cells in the row
+        let rowContainsSearchValue = false;
+
+        // Check each cell for the search value
+        for (let j = 1; j < cells.length; j++) {
+            if (cells[j].innerText.toLowerCase().includes(searchValue)) {
+                rowContainsSearchValue = true;
+                break;
+            }
+        }
+
+        // Show or hide the row based on the search value
+        rows[i].style.display = rowContainsSearchValue ? "" : "none";
+    }
+}
+    </script>
+</body>
+
+</html>

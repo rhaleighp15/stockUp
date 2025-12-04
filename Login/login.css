@@ -1,0 +1,104 @@
+body {
+    font-family: 'Roboto', Arial, sans-serif; /* Matches homepage font */
+    background: linear-gradient(to bottom, #3D52A0, #7091E6); /* Matches homepage gradient */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #fff; /* Default text color for the body */
+}
+
+.wrapper {
+    background: #fff; /* White background for contrast */
+    padding: 30px; /* Increased padding for a spacious layout */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Matches homepage card shadow */
+    width: 350px; /* Slightly wider for better usability */
+}
+
+h1 {
+    font-size: 2rem; /* Increased font size for better visibility */
+    margin-bottom: 20px;
+    color: #3D52A0; /* Matches homepage header color */
+    text-align: center; /* Only the title is centered */
+}
+
+.input-box {
+    margin-bottom: 20px;
+    text-align: left; /* Aligns labels and fields to the left */
+}
+
+.input-box label {
+    display: block;
+    margin-bottom: 8px;
+    color: #3D52A0; /* Matches homepage text color */
+    font-weight: bold;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px; /* Matches homepage button padding */
+    border: 1px solid #8697C4; /* Subtle border */
+    border-radius: 5px; /* Matches homepage button rounding */
+    box-sizing: border-box;
+    font-size: 1rem; /* Consistent font size */
+}
+
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 0.9rem; /* Slightly smaller for utility links */
+    color: #172d64; 
+}
+
+.remember-forgot a {
+    text-decoration: none;
+    color: #7091E6; /* Matches homepage button hover color */
+    transition: color 0.3s ease;
+}
+
+.remember-forgot a:hover {
+    color: #3D52A0; /* Matches homepage hover effect */
+}
+
+.try {
+    width: 100%;
+    padding: 12px; /* Matches homepage button size */
+    background-color: #3D52A0; /* Matches homepage button color */
+    border: none;
+    border-radius: 5px; /* Consistent rounding */
+    color: #fff;
+    font-size: 1.1rem; /* Matches homepage button font */
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.try:hover {
+    background-color: #7091E6; /* Matches homepage hover color */
+}
+
+.Register-link {
+    margin-top: 15px;
+    font-size: 0.9rem; /* Consistent with utility links */
+    text-align: center; /* Only register link is centered */
+    color: #172d64; 
+}
+
+.Register-link a {
+    color: #7091E6; /* Matches homepage button hover color */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.Register-link a:hover {
+    color: #3D52A0; /* Matches homepage hover effect */
+}
+
+.notification {
+    color: red;
+    text-align: center;
+    font-size: 0.95rem; /* Slightly larger for better visibility */
+}

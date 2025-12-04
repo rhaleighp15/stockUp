@@ -1,0 +1,308 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    display: flex;
+    height: 100vh;
+    background-color: #f4f4f4;
+}
+
+.navbar {
+    width: 220px;
+    background-color: #3D52A0; /* Same as before */
+    color: white;
+    padding: 15px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    height: 100%;
+    transition: margin-left 0.3s;
+}
+
+.navbar h2 {
+    color: white;
+    margin: 0 0 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #7091E6;
+}
+
+.hover-area {
+    width: 20px;
+    transition: width 0.3s;
+}
+
+.navbar i {
+    margin-right: 10px;
+}
+
+.main-content {
+    margin-left: 240px;
+    padding: 20px;
+    flex-grow: 1;
+    transition: margin-left 0.3s;
+}
+
+.user-info {
+    margin-bottom: 20px;
+    color: #3D52A0;
+}
+
+.grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #3D52A0;
+}
+
+.chart-container {
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #3D52A0;
+    color: white;
+}
+
+td input, td select {
+    width: 100%;
+    padding: 5px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Button Container */
+.button-container {
+    display: flex;
+    justify-content: flex-end; /* Align buttons to the right */
+    gap: 10px; /* Spacing between buttons */
+    margin-top: 20px;
+    width: 100%;
+}
+
+/* Search Container */
+.search-container {
+    flex-grow: 1;
+    margin-right: 20px;
+}
+
+.search-container input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+}
+
+/* Buttons */
+.button {
+    padding: 10px 20px;
+    background-color: #7091E6;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.button:hover {
+    background-color: #3D52A0;
+}
+
+.button-container > button {
+    margin-left: 10px;
+}
+
+footer {
+    margin-top: auto;
+    text-align: center;
+    color: #8697C4;
+    padding: 10px 0;
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.pagination .button {
+    padding: 5px 10px;
+    margin: 0 3px;
+    background-color: #7091E6;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.pagination .button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.pagination #page-info {
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+/* Dropdown Styles */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    background-color: #3D52A0;
+    min-width: 200px;
+    z-index: 1;
+    margin-left: 20px;
+    padding-left: 10px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    padding: 10px 15px;
+    color: #fff;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #7091E6;
+}
+
+/* Show dropdown content when hovering over dropdown */
+.dropdown:hover .dropdown-content,
+.dropdown-content:hover {
+    display: block; /* Show on hover */
+}
+
+.dropdown > a:after {
+    content: ' ▼'; /* Down arrow for the dropdown indicator */
+    font-size: 12px;
+    margin-left: auto; /* Move it to the rightmost part */
+}
+
+.left-button-container {
+    display: flex;
+    justify-content: flex-start; /* Aligns button to the left */
+    margin-top: 20px;
+    width: 100%;
+}
+
+.left-button-container .button {
+    padding: 10px 20px;
+    background-color: #7091E6;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.left-button-container .button:hover {
+    background-color: #3D52A0;
+}
+
+.action-buttons-container {
+    display: flex;
+    justify-content: space-between; /* Align left and right containers */
+    align-items: center; /* Vertically aligns the buttons */
+    width: 100%;
+    margin-top: 20px;
+}
+
+.left-button-container .button {
+    padding: 10px 20px;
+    background-color: #7091E6;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.left-button-container .button:hover {
+    background-color: #3D52A0;
+}
+
+.button-container {
+    display: flex;
+    gap: 10px; /* Space between buttons */
+}
+
+.button-container .button {
+    padding: 10px 20px;
+    background-color: #7091E6;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.button-container .button:hover {
+    background-color: #3D52A0;
+}
+
+/* Centering buttons in the action column */
+.action-column {
+    text-align: center; /* Centers content horizontally */
+    vertical-align: middle; /* Centers content vertically */
+}
+
+.action-column .button {
+    display: inline-block; /* Ensures buttons maintain their size */
+    margin: 0 auto; /* Centers the button horizontally if needed */
+    padding: 8px 16px;
+    background-color: #7091E6;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.action-column .button:hover {
+    background-color: #3D52A0;
+}

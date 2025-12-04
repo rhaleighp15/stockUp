@@ -1,0 +1,460 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #3D52A0;
+    color: white;
+}
+.navbar {
+    width: 220px;
+    background-color: #3D52A0;
+    color: white;
+    padding: 15px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    height: 100%;
+    transition: margin-left 0.3s;
+}
+
+.navbar h2 {
+    color: white;
+    margin: 0 0 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #7091E6;
+}
+
+.hover-area {
+    width: 20px;
+    transition: width 0.3s;
+}
+
+.navbar i {
+    margin-right: 10px;
+}
+
+.main-content {
+    margin-left: 240px;
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    transition: margin-left 0.3s;
+}
+
+.user-info {
+    margin-bottom: 20px;
+    color: #3D52A0;
+}
+
+.grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.iframe-container {
+    margin-top: 40px;
+    width: 100%;
+    height: 90vh;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    width: 100%;
+}
+
+input[type="submit"] {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #7091E6;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #3D52A0;
+}
+
+.iframe-container {
+    margin-top: 40px;
+    width: 100%;
+    height: 90vh;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+.button-container {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.search-container {
+    flex-grow: 1;
+    margin-right: 20px;
+}
+
+.search-container input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.button {
+    padding: 10px 20px;
+    background-color: #7091E6;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.button:hover {
+    background-color: #3D52A0;
+}
+
+.button-container > button {
+    margin-left: 10px;
+}
+
+footer {
+    margin-top: auto;
+    text-align: center;
+    color: #8697C4;
+    padding: 10px 0;
+}
+
+/* dropdown css */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    background-color: #3D52A0;
+    min-width: 200px; /* Slightly smaller width to enhance indentation effect */
+    z-index: 1;
+    margin-left: 20px; /* Add indentation */
+    padding-left: 10px; /* Add inner padding */
+}
+
+.dropdown-content a {
+    padding: 8px 10px; /* Reduce padding for a cleaner look */
+    color: #fff;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #7091E6;
+}
+
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown > a {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    position: relative; 
+}
+
+.dropdown > a:after {
+    content: ' ▼'; 
+    font-size: 12px;
+    margin-left: auto; 
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        margin-left: 20px;
+    }
+
+    .navbar {
+        margin-left: -220px;
+        position: fixed;
+        height: 100%;
+    }
+
+    .hover-area {
+        width: 20px;
+    }
+
+    .navbar:hover .hover-area {
+        width: 220px;
+    }
+}
+
+.button-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.button-container button {
+    padding: 10px 20px;
+    background-color: #7091E6;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.button-container button:hover {
+    background-color: #3D52A0;
+}
+
+
+
+.button-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.button-container button {
+    padding: 10px 20px;
+    background-color: #3D52A0;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.button-container button:hover {
+    background-color: #7091E6;
+}
+
+
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Fixed position */
+    z-index: 1000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    background-color: rgba(0, 0, 0, 0.5); /* Black overlay with opacity */
+}
+
+/* Modal content */
+.modal-content {
+    position: absolute;
+    top: 50%; /* Center vertically */
+    left: 50%; /* Center horizontally */
+    transform: translate(-50%, -50%); /* Adjust for the modal's size */
+    background-color: #fff; /* White background */
+    padding: 20px; /* Inner padding */
+    border: 1px solid #888; /* Gray border */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow effect */
+    width: 90%; /* Responsive width */
+    max-width: 800px; /* Maximum width */
+    max-height: 80vh; /* Maximum height: 80% of viewport */
+    overflow-y: auto; /* Enable scrolling for overflow content */
+    animation: fadeIn 0.4s; /* Smooth fade-in animation */
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Modal close button */
+.close {
+    color: #aaa; /* Gray color */
+    float: right; /* Align to the right */
+    font-size: 28px; /* Font size */
+    font-weight: bold; /* Bold font */
+}
+
+.close:hover,
+.close:focus {
+    color: #000; /* Black on hover */
+    text-decoration: none; /* No underline */
+    cursor: pointer; /* Pointer cursor */
+}
+
+/* Modal title and input labels */
+.modal-content h3 {
+    margin: 0 0 15px; /* Margin around the title */
+    font-size: 24px; /* Title font size */
+}
+
+.modal-content label {
+    margin-top: 10px; /* Margin above labels */
+    display: block; /* Make labels block elements */
+    font-weight: 600; /* Bold labels */
+}
+
+/* Button styling */
+.modal-content .button {
+    width: 100%; /* Full width for buttons */
+    padding: 10px; /* Padding */
+    background-color: rgb(100, 100, 201); /* Green background */
+    color: white; /* White text */
+    border: none; /* No border */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor */
+    font-size: 16px; /* Font size */
+}
+
+.modal-content td input[type="number"] {
+    width: 70px; /* Fixed width for quantity input */
+    padding: 5px; /* Add padding inside input */
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 4px; /* Rounded corners */
+    text-align: center; /* Center-align the number */
+    box-sizing: border-box; /* Include padding and border in width */
+}
+
+.modal-content .button:hover {
+    background-color: rgb(66, 66, 172); /* Darker color on hover */
+}
+
+.low-stock {
+    background-color: rgba(255, 0, 0, 0.1); /* Light red background */
+    color: #d80000; /* Red text color */
+    font-weight: bold;
+}
+
+button[disabled] {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+    pointer-events: none; /* Prevent any interaction */
+}
+
+.select-button {
+    padding: 12px 24px;
+    background-color: #3D52A0; /* Same as navbar color */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover effect */
+.select-button:hover {
+    background-color: #7091E6; /* Light blue when hovered */
+    transform: scale(1.05); /* Slight scale-up effect */
+}
+
+/* Focus effect */
+.select-button:focus {
+    outline: none;
+    border: 2px solid #7091E6; /* Add a blue border when focused */
+}
+
+/* Active effect (when the button is clicked) */
+.select-button:active {
+    background-color: #2a3d7f; /* Darker shade of the blue */
+    transform: scale(0.98); /* Slight shrink effect on click */
+}
+
+/* Optional: Add icon next to the text */
+.select-button i {
+    margin-right: 8px; /* Space between icon and text */
+}
+
+/* Custom width */
+.select-button.large {
+    width: 200px; /* Example of making the button wider */
+}
+
+.back-button{
+    color: #2a3d7f;
+}

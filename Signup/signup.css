@@ -1,0 +1,86 @@
+body {
+    font-family: 'Roboto', Arial, sans-serif; /* Matches homepage font */
+    background: linear-gradient(to bottom, #3D52A0, #7091E6); /* Matches homepage gradient */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #fff; /* Default text color for the body */
+}
+
+.signup {
+    background: #fff; /* White card background for contrast */
+    padding: 30px; /* Increased padding for better spacing */
+    border-radius: 10px; /* Slightly rounder for a modern look */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Matches homepage card shadow */
+    width: 350px; /* Slightly wider for better usability */
+}
+
+h1 {
+    font-size: 2rem; /* Increased font size for better visibility */
+    margin-bottom: 20px;
+    color: #3D52A0; /* Matches homepage header color */
+    text-align: center; /* Title remains centered */
+}
+
+.input-box {
+    margin-bottom: 20px;
+    text-align: left; /* Left-align labels and fields */
+}
+
+.input-box label {
+    display: block;
+    margin-bottom: 8px;
+    color: #3D52A0; /* Matches homepage text color */
+    font-weight: bold; /* Bold labels for clarity */
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px; /* Consistent padding with homepage buttons */
+    border: 1px solid #8697C4; /* Subtle border */
+    border-radius: 5px; /* Matches homepage button rounding */
+    box-sizing: border-box;
+    font-size: 1rem; /* Consistent font size */
+}
+
+.btn {
+    width: 100%;
+    padding: 12px; /* Matches homepage button size */
+    background-color: #3D52A0; /* Matches homepage button color */
+    border: none;
+    border-radius: 5px; /* Consistent rounding */
+    color: #fff; /* White text for readability */
+    font-size: 1.1rem; /* Matches homepage button font */
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #7091E6; /* Matches homepage hover effect */
+}
+
+p {
+    text-align: center; /* Center-align supporting text */
+    margin-top: 15px;
+    font-size: 0.9rem; /* Slightly smaller for supporting text */
+    color: #3D52A0; /* Text color to match buttons */
+}
+
+p a {
+    color: #7091E6; /* Matches homepage button hover color */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+p a:hover {
+    color: #3D52A0; /* Matches homepage hover effect */
+}
+
+.notification {
+    color: red; /* Default color for notifications */
+    text-align: center;
+    margin-top: 10px;
+    font-size: 0.95rem; /* Slightly larger for better visibility */
+}

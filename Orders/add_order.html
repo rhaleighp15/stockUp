@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Order</title>
+    <link rel="stylesheet" href="add_order.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+    
+     <div id="hover-area"></div>
+     <div class="navbar" id="navbar">
+        <h2>Menu</h2>
+        <a href="../Dashboard/Dashboard.php"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+        <a href="../Items/items.html"><i class="fas fa-box"></i> Items</a>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'productsDropdown')">
+                <i class="fas fa-shopping-cart"></i> Purchase Orders
+            </a>
+            <div class="dropdown-content" id="productsDropdown">
+                <a href="../Products/products.html">View Purchase Orders</a>
+                <a href="../Products/add_prod.html">Add Purchase Orders</a>
+                <a href="../Products/editproduct.html">Edit Purchase Orders</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'ordersDropdown')">
+                <i class="fas fa-cash-register"></i> Sales Orders
+            </a>
+            <div class="dropdown-content" id="ordersDropdown">
+                <a href="../Orders/orders.html">View Sales Orders</a>
+                <a href="../Orders/add_order.html">Add Sales Orders</a>
+                <a href="../Orders/editOrder.html">Edit Sales Orders</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'supplierDropdown')">
+                <i class="fas fa-industry"></i> Suppliers
+            </a>
+            <div class="dropdown-content" id="supplierDropdown">
+                <a href="../Supplier/supplier.php">Supplier List</a>
+                <a href="../Supplier/tracking.html">Tracking Purchase Orders</a>
+                <a href="../Supplier/register_supplier.php">Register Supplier</a>
+        </div>
+    
+        <a href="../Logout/logout.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </div>
+    </div>
+
+    <div class="main-content" id="main-content">
+        <div class="card">
+            <h1>Sales Order</h1>
+            <div>
+                <label for="productId">Product ID:</label>
+                <input type="text" id="productId" readonly>
+            </div>
+            <div>
+                <label for="productName">Product Name:</label>
+                <input type="text" id="productName" readonly>
+            </div>
+            <div>
+                <label for="orderQuantity">Order Quantity:</label>
+                <input type="number" id="orderQuantity" placeholder="Enter quantity" required>
+            </div>
+            <div>
+                <label for="userId">User ID:</label>
+                <input type="text" id="userId" readonly>
+            </div>
+            <div>
+                <label for="customerName">Customer Name:</label>
+                <input type="text" id="customerName" placeholder="Enter customer name" required>
+            </div>
+            <div>
+                <label for="customerEmail">Customer Email:</label>
+                <input type="email" id="customerEmail" placeholder="Enter email" required>
+            </div>
+            <div>
+                <label for="sellingPrice">Selling Price:</label>
+                <input type="text" id="sellingPrice" readonly>
+            </div>
+            <div>
+                <label for="totalAmount">Total Amount:</label>
+                <input type="text" id="totalAmount" readonly>
+            </div>
+            <button onclick="submitOrder()">Submit Order</button>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 StockUp Inventory Management System. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        const hoverArea = document.getElementById('hover-area');
+        const mainContent = document.getElementById('main-content');
+
+        hoverArea.addEventListener('mouseenter', () => {
+            navbar.style.marginLeft = '0';
+            mainContent.style.marginLeft = '240px';
+        });
+
+        hoverArea.addEventListener('mouseleave', () => {
+            if (!navbar.matches(':hover')) {
+                navbar.style.marginLeft = '-220px';
+                mainContent.style.marginLeft = '20px';
+            }
+        });
+
+        navbar.addEventListener('mouseenter', () => {
+            navbar.style.marginLeft = '0';
+            mainContent.style.marginLeft = '240px';
+        });
+
+        navbar.addEventListener('mouseleave', () => {
+            navbar.style.marginLeft = '-220px';
+            mainContent.style.marginLeft = '20px';
+        });
+
+
+        function getQueryParams() {
+            const params = {};
+            const queryString = window.location.search.substring(1);
+            const regex = /([^&=]+)=([^&]*)/g;
+            let match;
+
+            while ((match = regex.exec(queryString))) {
+                params[decodeURIComponent(match[1])] = decodeURIComponent(match[2]).replace(/\+/g, ' ');
+            }
+            return params;
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+            const params = getQueryParams();
+
+            // Populate fields with URL parameters
+            document.getElementById("productId").value = params.prodId || '';
+            document.getElementById("productName").value = params.productName || '';
+            document.getElementById("orderQuantity").value = params.orderQuantity || '';
+            document.getElementById("userId").value = params.userId || '';
+            document.getElementById("customerName").value = params.customerName || '';
+            document.getElementById("customerEmail").value = params.customerEmail || '';
+            document.getElementById("sellingPrice").value = params.sellingPrice || '';
+
+            // Update total amount when the quantity or selling price changes
+            document.getElementById("orderQuantity").addEventListener('input', updateTotalAmount);
+            document.getElementById("sellingPrice").addEventListener('input', updateTotalAmount);
+
+            // Initial calculation of total amount on load
+            updateTotalAmount();
+        });
+
+        function updateTotalAmount() {
+            const orderQuantity = parseFloat(document.getElementById("orderQuantity").value) || 0;
+            const sellingPrice = parseFloat(document.getElementById("sellingPrice").value) || 0;
+            const totalAmount = orderQuantity * sellingPrice;
+
+            // Display total amount
+            document.getElementById("totalAmount").value = totalAmount.toFixed(2); // Display to 2 decimal places
+        }
+
+        function updateProductStock(productId, orderQuantity) {
+            return fetch('update_stock.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ prodId: productId, orderQuantity: orderQuantity })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    console.log("Stock updated successfully");
+                    return true;
+                } else {
+                    alert(data.message);
+                    return false;
+                }
+            })
+            .catch(error => {
+                console.error('Error updating stock:', error);
+                return false;
+            });
+        }
+
+        function submitOrder() {
+            const productId = document.getElementById("productId").value;
+            const productName = document.getElementById("productName").value;
+            const orderQuantity = document.getElementById("orderQuantity").value;
+            const customerName = document.getElementById("customerName").value;
+            const userId = document.getElementById("userId").value;
+            const customerEmail = document.getElementById("customerEmail").value;
+            const sellingPrice = document.getElementById("sellingPrice").value;
+            const totalAmount = document.getElementById("totalAmount").value;
+
+            console.log("Submitting Order with the following data:", {
+                productId,
+                productName,
+                orderQuantity,
+                customerName,
+                userId,
+                customerEmail,
+                sellingPrice,
+                totalAmount
+            });
+
+            if (!productId || !orderQuantity || !customerName || !customerEmail || !productName || !totalAmount) {
+                alert("Please fill in all required fields.");
+                return;
+            }
+
+            // Check if the order quantity is available
+            if (orderQuantity <= 0) {
+                alert("Order quantity must be greater than 0.");
+                return;
+            }
+
+            // Update stock before placing the order
+            updateProductStock(productId, orderQuantity).then(stockUpdated => {
+                if (stockUpdated) {
+                    const orderData = [{
+                        prod_ID: productId,
+                        prod_name: productName,
+                        order_quantity: orderQuantity,
+                        customerName: customerName,
+                        customerEmail: customerEmail,
+                        userId: userId,
+                        selling_price: sellingPrice,
+                        total_amount: totalAmount,
+                    }];
+                    
+                    fetch('save_orders.php', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify(orderData)
+                    })
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.message === "Orders saved successfully") {
+                            alert("Order submitted successfully!");
+                            window.location.href = '../Orders/orders.html';
+                        } else {
+                            alert("Failed to submit order: " + data.message);
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Error:', error);
+                        alert("An error occurred while submitting the order.");
+                    });
+                }
+            });
+        }
+        
+
+        function toggleDropdown(event, dropdownId) {
+    event.preventDefault(); // Prevent default anchor click behavior
+    const dropdown = document.getElementById(dropdownId);
+    const isActive = dropdown.style.display === 'block';
+
+    // Toggle the clicked dropdown
+    dropdown.style.display = isActive ? 'none' : 'block';
+}
+
+// Close dropdown only if clicking outside and not on any dropdown
+window.onclick = function (event) {
+    if (!event.target.matches('.dropdown-toggle') && 
+        !event.target.closest('.dropdown-content')) {
+        const dropdowns = document.querySelectorAll('.dropdown-content');
+        dropdowns.forEach(d => d.style.display = 'none');
+    }
+};
+
+
+    </script>
+</body>
+
+</html>

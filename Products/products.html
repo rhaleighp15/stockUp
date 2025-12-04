@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Management</title>
+    <link rel="stylesheet" href="prod.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+       .modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0, 0, 0, 0.5); /* Black w/ opacity */
+    padding-top: 60px; /* Location of the box */
+}
+
+.modal-content {
+    background-color: #fff; /* White background */
+    margin: 5% auto; /* 15% from the top and centered */
+    padding: 20px; /* Padding inside the box */
+    border: 1px solid #888; /* Gray border */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow effect */
+    width: 90%; /* Width of the modal */
+    max-width: 400px; /* Max width */
+    animation: fadeIn 0.4s; /* Animation */
+}
+
+/* Modal close button */
+.close {
+    color: #aaa; /* Gray color */
+    float: right; /* Align to the right */
+    font-size: 28px; /* Font size */
+    font-weight: bold; /* Bold font */
+}
+
+.close:hover,
+.close:focus {
+    color: #000; /* Black on hover */
+    text-decoration: none; /* No underline */
+    cursor: pointer; /* Pointer cursor */
+}
+
+/* Modal title and input labels */
+.modal-content h3 {
+    margin: 0 0 15px; /* Margin around the title */
+    font-size: 24px; /* Title font size */
+}
+
+.modal-content label {
+    margin-top: 10px; /* Margin above labels */
+    display: block; /* Make labels block elements */
+    font-weight: 600; /* Bold labels */
+}
+
+/* Input fields styling */
+.modal-content input[type="text"],
+.modal-content input[type="email"],
+.modal-content input[type="number"] {
+    width: calc(100% - 20px); /* Full width minus padding */
+    padding: 10px; /* Padding */
+    margin-bottom: 15px; /* Space below inputs */
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 4px; /* Rounded corners */
+    box-sizing: border-box; /* Ensure padding is included in width */
+}
+
+/* Button styling */
+.modal-content .button {
+    width: 100%; /* Full width for buttons */
+    padding: 10px; /* Padding */
+    background-color: rgb(100, 100, 201); /* Green background */
+    color: white; /* White text */
+    border: none; /* No border */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor */
+    font-size: 16px; /* Font size */
+}
+
+.modal-content .button:hover {
+    background-color: rgb(66, 66, 172); ; /* Darker green on hover */
+}
+
+/* Animation for modal */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+    </style>
+</head>
+
+<body>
+    <div class="navbar" id="navbar">
+        <h2>Menu</h2>
+        <a href="../Dashboard/Dashboard.php"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+        <a href="../Items/items.html"><i class="fas fa-box"></i> Items</a>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'productsDropdown')">
+                <i class="fas fa-shopping-cart"></i> Purchase Orders
+            </a>
+            <div class="dropdown-content" id="productsDropdown">
+                <a href="../Products/products.html">View Purchase Orders</a>
+                <a href="../Products/add_prod.html">Add Purchase Orders</a>
+                <a href="../Products/editproduct.html">Edit Purchase Orders</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'ordersDropdown')">
+                <i class="fas fa-cash-register"></i> Sales Orders
+            </a>
+            <div class="dropdown-content" id="ordersDropdown">
+                <a href="../Orders/orders.html">View Sales Orders</a>
+                <a href="../Orders/add_order.html">Add Sales Orders</a>
+                <a href="../Orders/editOrder.html">Edit Sales Orders</a>
+            </div>
+        </div>
+        
+        <div class="dropdown">
+            <a href="#" class="dropdown-toggle" onclick="toggleDropdown(event, 'supplierDropdown')">
+                <i class="fas fa-industry"></i> Suppliers
+            </a>
+            <div class="dropdown-content" id="supplierDropdown">
+                <a href="../Supplier/supplier.php">Supplier List</a>
+                <a href="../Supplier/tracking.html">Tracking Purchase Orders</a>
+                <a href="../Supplier/register_supplier.php">Register Supplier</a>
+            </div>
+        </div>
+        
+        <a href="../Logout/logout.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+    </div>
+
+    <div class="hover-area" id="hover-area"></div>
+
+    <div class="main-content" id="main-content">
+        <div class="card">
+            <h2>Products Management</h2>
+            <p>Manage your products efficiently.</p>
+
+            <div class="button-container">
+                <div class="search-container">
+                    <input type="text" placeholder="Search products..." id="search-bar" aria-label="Search products" oninput="searchProducts()"">
+                </div>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th><input type="checkbox" id="select-all" onclick="toggleSelectAll(this)" aria-label="Select all products"></th>
+                        <th>#</th>
+                        <th>User ID</th>
+                        <th>Product ID</th>
+                        <th>Product Name</th>
+                        <th>Available Stock</th>
+                        <th>Selling Price</th>
+                        <th>Unit Cost</th>
+                        <th class="action-column">Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="product-table-body">
+                    <!-- Products will be populated here -->
+                </tbody>
+            </table>
+            <div class="action-buttons-container">
+                <div class ="left-button-container">
+                    <button class="button" id="back-to-homepage-button" onclick="goToHomepage()">Back to Homepage</button>
+                </div>
+                <div class="button-container">
+                    <button class="button" id="bulk-delete-button" onclick="bulkDelete()">Delete Selected</button>
+                    <button class="button" id="export-button" onclick="exportProducts()">Export</button>
+                    <button class="button" id="bulk-order-button" onclick="bulkOrder()">Bulk Sales Order</button> <!-- New Bulk Order Button -->
+                </div>
+            </div>
+
+<div class="pagination" id="pagination">
+    <button class="button" id="prev-button" onclick="changePage(-1)">Previous</button>
+    <span id="page-info">Page 1</span>
+    <button class="button" id="next-button" onclick="changePage(1)">Next</button>
+</div>
+
+<footer>
+    <p>&copy; 2024 StockUp Inventory Management System. All rights reserved.</p>
+</footer>
+
+<!-- Modal for Quantity Input -->
+<div id="quantityModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h3>Add to Order</h3>
+        <p id="modalProductInfo"></p>
+        <label for="customerName">Customer Name:</label>
+        <input type="text" id="customerName" placeholder="Enter customer name" required>
+        <label for="customerEmail">Email:</label>
+        <input type="email" id="customerEmail" placeholder="Enter email" required>
+        <input type="number" id="orderQuantity" placeholder="Enter quantity" min="1" required>
+        <button class="button" id="confirmOrderButton" onclick="confirmOrder()">Proceed To Order Form</button>
+    </div>
+</div>
+
+<div id="bulkOrderModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeBulkOrderModal()">&times;</span>
+        <h3>Bulk Order</h3>
+        <p>Confirm your bulk order details.</p>
+        <label for="bulkCustomerName">Customer Name:</label>
+        <input type="text" id="bulkCustomerName" placeholder="Enter customer name" required>
+        <label for="bulkCustomerEmail">Email:</label>
+        <input type="email" id="bulkCustomerEmail" placeholder="Enter email" required>
+        <div id="selectedProductsContainer"></div> <!-- Container for selected products -->
+        <button class="button" id="confirmBulkOrderButton" onclick="confirmBulkOrder()">Proceed To Order Form</button>
+    </div>
+</div>
+
+<script>
+    let currentPage = 1;
+    const pageSize = 20;
+    let totalProducts = 0;
+    const selectedProductsForBulkOrder = [];
+    
+    function editProduct(id) {
+        window.location.href = `editproduct.php?prod_ID=${id}`;
+    }
+
+    document.addEventListener("DOMContentLoaded", function () {
+        const userId = 123; // Replace this with logic to get the logged-in user's ID
+
+        fetchProducts(currentPage); // Initial fetch
+
+        function fetchProducts(page) {
+            fetch(`fetch_prod.php?page=${page}&size=${pageSize}`)
+                .then(response => response.json())
+                .then(data => {
+                    console.log("Fetched data:", data); // Debug: Log the fetched data
+                    if (data.products) {
+                        totalProducts = data.total;
+                        populateProductTable(data.products);
+                        updatePagination();
+                    } else {
+                        alert(data.message || "Failed to fetch products.");
+                    }
+                })
+                .catch(error => {
+                    console.error('Error fetching data:', error);
+                    alert("An error occurred while fetching products.");
+                });
+        }
+
+        function populateProductTable(products) {
+            const tableBody = document.getElementById("product-table-body");
+            tableBody.innerHTML = ""; // Clear previous table rows
+
+            products.forEach((product, index) => {
+                const newRow = document.createElement("tr");
+                newRow.innerHTML = `
+                    <td><input type="checkbox" class="product-checkbox" value="${product.prod_ID}"></td>
+                    <td>${(currentPage - 1) * pageSize + index + 1}</td>
+                    <td>${product.userId}</td>
+                    <td>${product.prod_ID}</td>
+                    <td>${product.prod_name}</td>
+                    <td>${product.available_stocks}</td>
+                    <td>${product.selling_price}</td>
+                    <td>${product.cost_price}</td>
+                    <td class="action-column">
+                        <button class="button purchase-button" onclick="showModal(${product.prod_ID}, '${product.prod_name}', ${product.available_stocks}, ${product.selling_price}, ${userId})">Sales Order</button>
+                        <button class="button order-product-button" onclick="window.location.href = '../Supplier/supplier.php';">Purchase Order</button>
+                    </td>
+                `;
+                tableBody.appendChild(newRow);
+            });
+        }
+
+        function updatePagination() {
+            const totalPages = Math.ceil(totalProducts / pageSize);
+            document.getElementById("page-info").innerText = `Page ${currentPage}`;
+            document.getElementById("prev-button").disabled = currentPage === 1;
+            document.getElementById("next-button").disabled = currentPage === totalPages;
+            console.log("Pagination Updated: ", totalPages, "Total Products:", totalProducts); // Debug: Log pagination info
+        }
+
+        window.changePage = function (direction) {
+            const totalPages = Math.ceil(totalProducts / pageSize);
+            currentPage += direction;
+            currentPage = Math.max(1, Math.min(currentPage, totalPages));
+            console.log("Changing to Page:", currentPage); // Debug: Log page changes
+            fetchProducts(currentPage);
+        };
+    });
+        function goToHomepage() {
+            window.location.href = '../Overview/homepage.html';
+        }
+    
+        function toggleSelectAll(selectAllCheckbox) {
+            const checkboxes = document.querySelectorAll('.product-checkbox');
+            checkboxes.forEach(checkbox => {
+                checkbox.checked = selectAllCheckbox.checked;
+            });
+        }
+
+        function bulkDelete() {
+    const selectedCheckboxes = document.querySelectorAll('.product-checkbox:checked');
+    const selectedIds = Array.from(selectedCheckboxes).map(checkbox => checkbox.value);
+
+    if (selectedIds.length === 0) {
+        alert("Please select at least one product to delete.");
+        return;
+    }
+
+    const confirmation = confirm("Are you sure you want to delete the selected products?");
+    if (confirmation) {
+        fetch('bulkDel_prod.php', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({ ids: selectedIds })
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log(data); 
+            if (data.success) {
+                alert("Products deleted successfully.");
+                location.reload(); // Refresh the page
+            } else {
+                alert(data.message || "Failed to delete products.");
+            }
+        })
+        .catch(error => {
+            console.error('Error deleting products:', error);
+        });
+    }
+}
+
+    
+function exportProducts() {
+            fetch(`fetch_prod.php`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.products) {
+                        const csvContent = "data:text/csv;charset=utf-8,"
+                            + ["User ID,Product ID,Product Name,Quantity,Price"]
+                            .concat(data.products.map(products =>
+                                `${products.userId},${products.prod_ID},${products.prod_name},${products.prod_quantity},${products.selling_price}`))
+                            .join("\n");
+
+                        const encodedUri = encodeURI(csvContent);
+                        const link = document.createElement("a");
+                        link.setAttribute("href", encodedUri);
+                        link.setAttribute("download", "products_export.csv");
+                        document.body.appendChild(link);
+
+                        link.click();
+                        document.body.removeChild(link);
+                    } else {
+                        alert("No products found to export.");
+                    }
+                })
+                .catch(error => {
+                    console.error('Error exporting products:', error);
+                });
+        }
+    
+        function showModal(prodId, prodName, availableStock, sellingPrice, userId) {
+            selectedProduct = { prodId, prodName, availableStock, sellingPrice, userId }; // Store selected product info
+            document.getElementById("modalProductInfo").innerText = `Product: ${prodName}, Available Stock: ${availableStock}`;
+            document.getElementById("quantityModal").style.display = "block";
+        }
+    
+        function closeModal() {
+            document.getElementById("quantityModal").style.display = "none";
+        }
+    
+        function confirmOrder() {
+            const orderQuantity = document.getElementById("orderQuantity").value;
+            const customerName = document.getElementById("customerName").value;
+            const customerEmail = document.getElementById("customerEmail").value;
+
+            if (orderQuantity > selectedProduct.availableStock) {
+                alert("Order quantity exceeds available stock!");
+                return;
+            }
+
+            const orderDetails = {
+                userId: selectedProduct.userId,
+                prodId: selectedProduct.prodId,
+                productName: selectedProduct.prodName, // Ensure the key matches exactly
+                orderQuantity: orderQuantity,           // Ensure the key matches exactly
+                sellingPrice: selectedProduct.sellingPrice,
+                customerName: customerName,
+                customerEmail: customerEmail
+            };
+
+            // Redirect to add_order.html with the order details
+            const queryString = new URLSearchParams(orderDetails).toString();
+            window.location.href = `../Orders/add_order.html?${queryString}`;
+        }
+
+        // Function to handle bulk order
+        // Declare the array outside of functions if not already done.
+
+function bulkOrder() {
+    const selectedCheckboxes = document.querySelectorAll('.product-checkbox:checked');
+    if (selectedCheckboxes.length === 0) {
+        alert("Please select at least one product for bulk order.");
+        return;
+    }
+
+    selectedProductsForBulkOrder.length = 0; // Reset previous selection
+    document.getElementById("selectedProductsContainer").innerHTML = "";
+
+    selectedCheckboxes.forEach(checkbox => {
+        const row = checkbox.closest("tr");
+        const product = {
+            prodId: row.cells[3].innerText,
+            prodName: row.cells[4].innerText,
+            availableStock: row.cells[5].innerText,
+            sellingPrice: row.cells[6].innerText
+        };
+        selectedProductsForBulkOrder.push(product);
+
+        const productDiv = document.createElement("div");
+        productDiv.innerHTML = `
+            <p>${product.prodName} (Available Stock: ${product.availableStock})</p>
+            <input type="number" class="bulk-order-quantity" placeholder="Enter quantity" min="1" max="${product.availableStock}" data-prod-id="${product.prodId}">
+        `;
+        document.getElementById("selectedProductsContainer").appendChild(productDiv);
+    });
+
+    document.getElementById("bulkOrderModal").style.display = "block";
+}
+
+// Close bulk order modal
+function closeBulkOrderModal() {
+    document.getElementById("bulkOrderModal").style.display = "none";
+}
+
+// Confirm bulk order
+function confirmBulkOrder() {
+    const Customer_Name = document.getElementById("bulkCustomerName").value;
+    const Customer_Email = document.getElementById("bulkCustomerEmail").value;
+
+    if (!Customer_Name || !Customer_Email) {
+        alert("Please fill in all required customer details.");
+        return;
+    }
+
+    // Generate a random customer ID
+    const customerId = generateCustomerId();
+
+    const bulkOrderDetails = selectedProductsForBulkOrder.reduce((acc, product) => {
+        const quantityInput = document.querySelector(`.bulk-order-quantity[data-prod-id="${product.prodId}"]`);
+        const orderQuantity = parseInt(quantityInput.value);
+
+        if (orderQuantity > product.availableStock) {
+            alert(`Quantity for ${product.prodName} exceeds available stock.`);
+            return acc;
+        }
+
+        acc.push({
+            userId: customerId, // Use the generated customer ID
+            prodId: product.prodId,
+            productName: product.prodName,
+            orderQuantity: orderQuantity,
+            sellingPrice: product.sellingPrice,
+            Customer_Name: Customer_Name,
+            Customer_Email: Customer_Email // Pass customer details
+        });
+        return acc;
+    }, []);
+
+    if (bulkOrderDetails.length === 0) {
+        alert("No valid bulk order details found.");
+        return;
+    }
+
+    // Construct the query string with the random customer ID
+    const queryString = new URLSearchParams({
+        customerId: customerId,
+        customerName: encodeURIComponent(Customer_Name),
+        customerEmail: encodeURIComponent(Customer_Email),
+        orders: JSON.stringify(bulkOrderDetails)
+    }).toString();
+
+    // Redirect to add_bulkOrder.html with the query string
+    window.location.href = `../Orders/add_bulkOrder.html?${queryString}`;
+}
+
+// Function to generate a random customer ID
+function generateCustomerId() {
+    return Math.floor(Math.random() * 1000000); // Generates a random ID between 0 and 999,999
+}
+
+
+        const navbar = document.getElementById('navbar');
+        const hoverArea = document.getElementById('hover-area');
+        const mainContent = document.getElementById('main-content');
+
+        function toggleDropdown(event, dropdownId) {
+    event.preventDefault(); // Prevent default anchor click behavior
+    const dropdown = document.getElementById(dropdownId);
+    const isActive = dropdown.style.display === 'block';
+
+    // Toggle the clicked dropdown
+    dropdown.style.display = isActive ? 'none' : 'block';
+}
+
+// Close dropdown only if clicking outside and not on any dropdown
+window.onclick = function (event) {
+    if (!event.target.matches('.dropdown-toggle') && 
+        !event.target.closest('.dropdown-content')) {
+        const dropdowns = document.querySelectorAll('.dropdown-content');
+        dropdowns.forEach(d => d.style.display = 'none');
+    }
+};
+
+        hoverArea.addEventListener('mouseenter', () => {
+            navbar.style.marginLeft = '0';
+            mainContent.style.marginLeft = '240px';
+        });
+
+        hoverArea.addEventListener('mouseleave', () => {
+            if (!navbar.matches(':hover')) {
+                navbar.style.marginLeft = '-220px';
+                mainContent.style.marginLeft = '20px';
+            }
+        });
+
+        navbar.addEventListener('mouseenter', () => {
+            navbar.style.marginLeft = '0';
+            mainContent.style.marginLeft = '240px';
+        });
+
+        navbar.addEventListener('mouseleave', () => {
+            navbar.style.marginLeft = '-220px';
+            mainContent.style.marginLeft = '20px';
+        });
+
+        function searchProducts() {
+    const searchValue = document.getElementById("search-bar").value.toLowerCase(); // Get the search value and convert to lowercase
+    const tableBody = document.getElementById("product-table-body"); // Get the table body
+    const rows = tableBody.getElementsByTagName("tr"); // Get all rows in the table
+
+    // Loop through all table rows and hide those that don't match the search
+    for (let i = 0; i < rows.length; i++) {
+        const cells = rows[i].getElementsByTagName("td"); // Get all cells in the row
+        let rowContainsSearchValue = false;
+
+        // Check each cell for the search value
+        for (let j = 1; j < cells.length; j++) {
+            if (cells[j].innerText.toLowerCase().includes(searchValue)) {
+                rowContainsSearchValue = true;
+                break;
+            }
+        }
+
+        // Show or hide the row based on the search value
+        rows[i].style.display = rowContainsSearchValue ? "" : "none";
+    }
+}
+    </script>
+</body>
+
+</html>

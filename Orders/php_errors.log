@@ -1,0 +1,2794 @@
+[22-Oct-2024 11:01:51 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:01:51 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:01:51 Europe/Berlin] User ID: 11
+[22-Oct-2024 11:01:51 Europe/Berlin] Received input: [{"prod_ID":"31","prod_name":"Batmobile","order_quantity":"2","customerName":"batman","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"232","order_stocks":"In Stock"}]
+[22-Oct-2024 11:01:51 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 31
+            [prod_name] => Batmobile
+            [order_quantity] => 2
+            [customerName] => batman
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 232
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:01:51 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:02:25 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:02:25 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:02:25 Europe/Berlin] User ID: 11
+[22-Oct-2024 11:02:25 Europe/Berlin] Received input: [{"prod_ID":"31","prod_name":"Batmobile","order_quantity":"1","customerName":"batman","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"232","order_stocks":"In Stock"}]
+[22-Oct-2024 11:02:25 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 31
+            [prod_name] => Batmobile
+            [order_quantity] => 1
+            [customerName] => batman
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 232
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:02:25 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:06:45 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:06:45 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:06:45 Europe/Berlin] User ID: 11
+[22-Oct-2024 11:06:45 Europe/Berlin] Received input: [{"prod_ID":"31","prod_name":"Batmobile","order_quantity":"10","customerName":"batman","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"232","order_stocks":"In Stock"}]
+[22-Oct-2024 11:06:45 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 31
+            [prod_name] => Batmobile
+            [order_quantity] => 10
+            [customerName] => batman
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 232
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:06:45 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:10:18 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:10:18 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:10:18 Europe/Berlin] User ID: 11
+[22-Oct-2024 11:10:18 Europe/Berlin] Received input: [{"prod_ID":"31","prod_name":"Batmobile","order_quantity":"2","customerName":"batman","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"232","order_stocks":"In Stock"}]
+[22-Oct-2024 11:10:18 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 31
+            [prod_name] => Batmobile
+            [order_quantity] => 2
+            [customerName] => batman
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 232
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:10:18 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:16:36 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:16:36 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:16:36 Europe/Berlin] User ID: 9
+[22-Oct-2024 11:16:36 Europe/Berlin] Received input: [{"prod_ID":"24","prod_name":"Lipstick","order_quantity":"4","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"0","order_stocks":"In Stock"}]
+[22-Oct-2024 11:16:36 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 24
+            [prod_name] => Lipstick
+            [order_quantity] => 4
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 0
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:16:36 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:20:12 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:20:12 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:20:12 Europe/Berlin] User ID: 9
+[22-Oct-2024 11:20:12 Europe/Berlin] Received input: [{"prod_ID":"24","prod_name":"Lipstick","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"0","order_stocks":"In Stock"}]
+[22-Oct-2024 11:20:12 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 24
+            [prod_name] => Lipstick
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 0
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:20:12 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:21:26 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:21:26 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:21:26 Europe/Berlin] User ID: 9
+[22-Oct-2024 11:21:26 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"oishi","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"15","order_stocks":"In Stock"}]
+[22-Oct-2024 11:21:26 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => oishi
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 15
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:21:26 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:26:03 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:26:03 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:26:03 Europe/Berlin] User ID: 9
+[22-Oct-2024 11:26:03 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"oishi","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"15","order_stocks":"In Stock"}]
+[22-Oct-2024 11:26:03 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => oishi
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 15
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:26:03 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:26:51 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:26:51 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:26:51 Europe/Berlin] User ID: 9
+[22-Oct-2024 11:26:51 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"oishi","order_quantity":"1","customerName":"asda","customerEmail":"askjdfaj@gmail.com","userId":"123","selling_price":"15","order_stocks":"In Stock"}]
+[22-Oct-2024 11:26:51 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => oishi
+            [order_quantity] => 1
+            [customerName] => asda
+            [customerEmail] => askjdfaj@gmail.com
+            [userId] => 123
+            [selling_price] => 15
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:26:51 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:28:43 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:28:43 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:28:43 Europe/Berlin] User ID: 9
+[22-Oct-2024 11:28:43 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"oishi","order_quantity":"2","customerName":"rhaleigh","customerEmail":"niga@gmail.com","userId":"123","selling_price":"15","order_stocks":"In Stock"}]
+[22-Oct-2024 11:28:43 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => oishi
+            [order_quantity] => 2
+            [customerName] => rhaleigh
+            [customerEmail] => niga@gmail.com
+            [userId] => 123
+            [selling_price] => 15
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:28:43 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:29:35 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:29:35 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:29:35 Europe/Berlin] User ID: 9
+[22-Oct-2024 11:29:35 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"oishi","order_quantity":"12","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"15","order_stocks":"In Stock"}]
+[22-Oct-2024 11:29:35 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => oishi
+            [order_quantity] => 12
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 15
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:29:35 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:42:30 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:42:30 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:42:30 Europe/Berlin] User ID: 9
+[22-Oct-2024 11:42:30 Europe/Berlin] Received input: [{"prod_ID":"34","prod_name":"yema","order_quantity":"5","customerName":"rlaey","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"10","order_stocks":"In Stock"}]
+[22-Oct-2024 11:42:30 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 34
+            [prod_name] => yema
+            [order_quantity] => 5
+            [customerName] => rlaey
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 10
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:42:30 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 11:43:07 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 11:43:07 Europe/Berlin] Database connection successful
+[22-Oct-2024 11:43:07 Europe/Berlin] User ID: 9
+[22-Oct-2024 11:43:07 Europe/Berlin] Received input: [{"prod_ID":"34","prod_name":"yema","order_quantity":"2","customerName":"dsfas","customerEmail":"askjdfaj@gmail.com","userId":"123","selling_price":"10","order_stocks":"In Stock"}]
+[22-Oct-2024 11:43:07 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 34
+            [prod_name] => yema
+            [order_quantity] => 2
+            [customerName] => dsfas
+            [customerEmail] => askjdfaj@gmail.com
+            [userId] => 123
+            [selling_price] => 10
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 11:43:07 Europe/Berlin] Order inserted successfully
+[22-Oct-2024 12:08:03 Europe/Berlin] save_orders.php script started
+[22-Oct-2024 12:08:03 Europe/Berlin] Database connection successful
+[22-Oct-2024 12:08:03 Europe/Berlin] User ID: 9
+[22-Oct-2024 12:08:03 Europe/Berlin] Received input: [{"prod_ID":"34","prod_name":"yema","order_quantity":"1","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"10","order_stocks":"In Stock"}]
+[22-Oct-2024 12:08:03 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 34
+            [prod_name] => yema
+            [order_quantity] => 1
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 10
+            [order_stocks] => In Stock
+        )
+
+)
+
+[22-Oct-2024 12:08:03 Europe/Berlin] Order inserted successfully
+[01-Nov-2024 08:45:36 Europe/Berlin] save_orders.php script started
+[01-Nov-2024 08:45:36 Europe/Berlin] Database connection successful
+[01-Nov-2024 08:45:36 Europe/Berlin] User ID: 15
+[01-Nov-2024 08:45:36 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Cup+Noodles","order_quantity":"149","customerName":"bruce+wayne","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"20","order_stocks":"In Stock"}]
+[01-Nov-2024 08:45:36 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Cup+Noodles
+            [order_quantity] => 149
+            [customerName] => bruce+wayne
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 20
+            [order_stocks] => In Stock
+        )
+
+)
+
+[01-Nov-2024 08:45:36 Europe/Berlin] Order inserted successfully
+[01-Nov-2024 08:48:27 Europe/Berlin] save_orders.php script started
+[01-Nov-2024 08:48:27 Europe/Berlin] Database connection successful
+[01-Nov-2024 08:48:27 Europe/Berlin] User ID: 15
+[01-Nov-2024 08:48:27 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Cup+Noodles","order_quantity":"1","customerName":"batemaaan","customerEmail":"33@gmail.com","userId":"123","selling_price":"20","order_stocks":"In Stock"}]
+[01-Nov-2024 08:48:27 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Cup+Noodles
+            [order_quantity] => 1
+            [customerName] => batemaaan
+            [customerEmail] => 33@gmail.com
+            [userId] => 123
+            [selling_price] => 20
+            [order_stocks] => In Stock
+        )
+
+)
+
+[01-Nov-2024 08:48:27 Europe/Berlin] Order inserted successfully
+[01-Nov-2024 09:26:01 Europe/Berlin] save_orders.php script started
+[01-Nov-2024 09:26:01 Europe/Berlin] Database connection successful
+[01-Nov-2024 09:26:01 Europe/Berlin] User ID: 15
+[01-Nov-2024 09:26:01 Europe/Berlin] Received input: [{"prod_ID":"34","prod_name":"Noodles","order_quantity":"20","customerName":"batman","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"120","order_stocks":"In Stock"}]
+[01-Nov-2024 09:26:01 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 34
+            [prod_name] => Noodles
+            [order_quantity] => 20
+            [customerName] => batman
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 120
+            [order_stocks] => In Stock
+        )
+
+)
+
+[01-Nov-2024 09:26:01 Europe/Berlin] Order inserted successfully
+[01-Nov-2024 09:50:47 Europe/Berlin] save_orders.php script started
+[01-Nov-2024 09:50:47 Europe/Berlin] Database connection successful
+[01-Nov-2024 09:50:47 Europe/Berlin] User ID: 16
+[01-Nov-2024 09:50:47 Europe/Berlin] Received input: [{"prod_ID":"35","prod_name":"Cup+Noodle","order_quantity":"150","customerName":"batman","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"25","order_stocks":"In Stock"}]
+[01-Nov-2024 09:50:47 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 35
+            [prod_name] => Cup+Noodle
+            [order_quantity] => 150
+            [customerName] => batman
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 25
+            [order_stocks] => In Stock
+        )
+
+)
+
+[01-Nov-2024 09:50:47 Europe/Berlin] Order inserted successfully
+[01-Nov-2024 10:26:55 Europe/Berlin] save_orders.php script started
+[01-Nov-2024 10:26:55 Europe/Berlin] Database connection successful
+[01-Nov-2024 10:26:55 Europe/Berlin] User ID: 16
+[01-Nov-2024 10:26:55 Europe/Berlin] Received input: [{"prod_ID":"39","prod_name":"Noodles","order_quantity":"250","customerName":"batman","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"2500","order_stocks":"In Stock"}]
+[01-Nov-2024 10:26:55 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 39
+            [prod_name] => Noodles
+            [order_quantity] => 250
+            [customerName] => batman
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 2500
+            [order_stocks] => In Stock
+        )
+
+)
+
+[01-Nov-2024 10:26:55 Europe/Berlin] Order inserted successfully
+[01-Nov-2024 10:53:17 Europe/Berlin] save_orders.php script started
+[01-Nov-2024 10:53:17 Europe/Berlin] Database connection successful
+[01-Nov-2024 10:53:17 Europe/Berlin] User ID: 16
+[01-Nov-2024 10:53:17 Europe/Berlin] Received input: [{"prod_ID":"42","prod_name":"Car","order_quantity":"200","customerName":"batemaaan","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"210","order_stocks":"In Stock"}]
+[01-Nov-2024 10:53:17 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 42
+            [prod_name] => Car
+            [order_quantity] => 200
+            [customerName] => batemaaan
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 210
+            [order_stocks] => In Stock
+        )
+
+)
+
+[01-Nov-2024 10:53:17 Europe/Berlin] Order inserted successfully
+[01-Nov-2024 11:05:45 Europe/Berlin] save_orders.php script started
+[01-Nov-2024 11:05:45 Europe/Berlin] Database connection successful
+[01-Nov-2024 11:05:45 Europe/Berlin] User ID: 16
+[01-Nov-2024 11:05:45 Europe/Berlin] Received input: [{"prod_ID":"44","prod_name":"Cup+Noodles","order_quantity":"2321","customerName":"batemaaan","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"250","order_stocks":"In Stock"}]
+[01-Nov-2024 11:05:45 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 44
+            [prod_name] => Cup+Noodles
+            [order_quantity] => 2321
+            [customerName] => batemaaan
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 250
+            [order_stocks] => In Stock
+        )
+
+)
+
+[01-Nov-2024 11:05:45 Europe/Berlin] Order inserted successfully
+[01-Nov-2024 11:22:21 Europe/Berlin] save_orders.php script started
+[01-Nov-2024 11:22:21 Europe/Berlin] Database connection successful
+[01-Nov-2024 11:22:21 Europe/Berlin] User ID: 16
+[01-Nov-2024 11:22:21 Europe/Berlin] Received input: [{"prod_ID":"45","prod_name":"Keyboard","order_quantity":"2111","customerName":"batman","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"2100","order_stocks":"In Stock"}]
+[01-Nov-2024 11:22:21 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 45
+            [prod_name] => Keyboard
+            [order_quantity] => 2111
+            [customerName] => batman
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 2100
+            [order_stocks] => In Stock
+        )
+
+)
+
+[01-Nov-2024 11:22:21 Europe/Berlin] Order inserted successfully
+[08-Nov-2024 05:13:53 Europe/Berlin] save_orders.php script started
+[08-Nov-2024 05:13:53 Europe/Berlin] Database connection successful
+[08-Nov-2024 05:13:53 Europe/Berlin] User ID: 9
+[08-Nov-2024 05:13:53 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Kaldero","order_quantity":"3","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"200","order_stocks":"In Stock"}]
+[08-Nov-2024 05:13:53 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Kaldero
+            [order_quantity] => 3
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 200
+            [order_stocks] => In Stock
+        )
+
+)
+
+[08-Nov-2024 05:13:53 Europe/Berlin] Order inserted successfully
+[08-Nov-2024 05:59:44 Europe/Berlin] save_orders.php script started
+[08-Nov-2024 05:59:44 Europe/Berlin] Database connection successful
+[08-Nov-2024 05:59:44 Europe/Berlin] User ID: 9
+[08-Nov-2024 05:59:44 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Kalderow","order_quantity":"2","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"200","order_stocks":"In Stock"}]
+[08-Nov-2024 05:59:44 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Kalderow
+            [order_quantity] => 2
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 200
+            [order_stocks] => In Stock
+        )
+
+)
+
+[08-Nov-2024 05:59:44 Europe/Berlin] Order inserted successfully
+[08-Nov-2024 06:09:57 Europe/Berlin] save_orders.php script started
+[08-Nov-2024 06:09:57 Europe/Berlin] Database connection successful
+[08-Nov-2024 06:09:57 Europe/Berlin] User ID: 9
+[08-Nov-2024 06:09:57 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Kalderow","order_quantity":"2","customerName":"dsfas","customerEmail":"adfa","userId":"123","selling_price":"200","order_stocks":"In Stock"}]
+[08-Nov-2024 06:09:57 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Kalderow
+            [order_quantity] => 2
+            [customerName] => dsfas
+            [customerEmail] => adfa
+            [userId] => 123
+            [selling_price] => 200
+            [order_stocks] => In Stock
+        )
+
+)
+
+[08-Nov-2024 06:09:57 Europe/Berlin] Order inserted successfully
+[08-Nov-2024 06:32:29 Europe/Berlin] save_orders.php script started
+[08-Nov-2024 06:32:29 Europe/Berlin] Database connection successful
+[08-Nov-2024 06:32:29 Europe/Berlin] User ID: 9
+[08-Nov-2024 06:32:29 Europe/Berlin] Received input: [{"prod_ID":"24","prod_name":"Lipstick","order_quantity":"5","customerName":"niga","customerEmail":"afjka@gmail.com","userId":"123","selling_price":"99","order_stocks":"In Stock"}]
+[08-Nov-2024 06:32:29 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 24
+            [prod_name] => Lipstick
+            [order_quantity] => 5
+            [customerName] => niga
+            [customerEmail] => afjka@gmail.com
+            [userId] => 123
+            [selling_price] => 99
+            [order_stocks] => In Stock
+        )
+
+)
+
+[08-Nov-2024 06:32:29 Europe/Berlin] Order inserted successfully
+[08-Nov-2024 06:39:18 Europe/Berlin] save_orders.php script started
+[08-Nov-2024 06:39:18 Europe/Berlin] Database connection successful
+[08-Nov-2024 06:39:18 Europe/Berlin] User ID: 9
+[08-Nov-2024 06:39:18 Europe/Berlin] Received input: [{"prod_ID":"24","prod_name":"Lipstick","order_quantity":"2","customerName":"rlaey","customerEmail":"afjka@gmail.com","userId":"123","selling_price":"99","order_stocks":"In Stock"}]
+[08-Nov-2024 06:39:18 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 24
+            [prod_name] => Lipstick
+            [order_quantity] => 2
+            [customerName] => rlaey
+            [customerEmail] => afjka@gmail.com
+            [userId] => 123
+            [selling_price] => 99
+            [order_stocks] => In Stock
+        )
+
+)
+
+[08-Nov-2024 06:39:18 Europe/Berlin] Order inserted successfully
+[08-Nov-2024 07:40:52 Europe/Berlin] save_orders.php script started
+[08-Nov-2024 07:40:52 Europe/Berlin] Database connection successful
+[08-Nov-2024 07:40:52 Europe/Berlin] User ID: 9
+[08-Nov-2024 07:40:52 Europe/Berlin] Received input: [{"prod_ID":"24","prod_name":"Lipstick","order_quantity":"1","customerName":"asda","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"99","order_stocks":"In Stock"}]
+[08-Nov-2024 07:40:52 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 24
+            [prod_name] => Lipstick
+            [order_quantity] => 1
+            [customerName] => asda
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 99
+            [order_stocks] => In Stock
+        )
+
+)
+
+[08-Nov-2024 07:40:52 Europe/Berlin] Order inserted successfully
+[08-Nov-2024 07:51:36 Europe/Berlin] save_orders.php script started
+[08-Nov-2024 07:51:36 Europe/Berlin] Database connection successful
+[08-Nov-2024 07:51:36 Europe/Berlin] User ID: 9
+[08-Nov-2024 07:51:36 Europe/Berlin] Received input: [{"prod_ID":"24","prod_name":"Lipstick","order_quantity":"1","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"99","order_stocks":"In Stock"}]
+[08-Nov-2024 07:51:36 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 24
+            [prod_name] => Lipstick
+            [order_quantity] => 1
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 99
+            [order_stocks] => In Stock
+        )
+
+)
+
+[08-Nov-2024 07:51:36 Europe/Berlin] Order inserted successfully
+[08-Nov-2024 09:06:32 Europe/Berlin] save_orders.php script started
+[08-Nov-2024 09:06:32 Europe/Berlin] Database connection successful
+[08-Nov-2024 09:06:32 Europe/Berlin] User ID: 18
+[08-Nov-2024 09:06:32 Europe/Berlin] Received input: [{"prod_ID":"69","prod_name":"Noodles","order_quantity":"1300","customerName":"Clark","customerEmail":"supe@gmail.com","userId":"123","selling_price":"20","order_stocks":"In Stock"}]
+[08-Nov-2024 09:06:32 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 69
+            [prod_name] => Noodles
+            [order_quantity] => 1300
+            [customerName] => Clark
+            [customerEmail] => supe@gmail.com
+            [userId] => 123
+            [selling_price] => 20
+            [order_stocks] => In Stock
+        )
+
+)
+
+[08-Nov-2024 09:06:32 Europe/Berlin] Order inserted successfully
+[08-Nov-2024 10:58:23 Europe/Berlin] save_orders.php script started
+[08-Nov-2024 10:58:23 Europe/Berlin] Database connection successful
+[08-Nov-2024 10:58:23 Europe/Berlin] User ID: 11
+[08-Nov-2024 10:58:23 Europe/Berlin] Received input: [{"prod_ID":"43","prod_name":"Hamburger","order_quantity":"500","customerName":"batman","customerEmail":"batman@gmail.com","userId":"123","selling_price":"23","order_stocks":"In Stock"}]
+[08-Nov-2024 10:58:23 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 43
+            [prod_name] => Hamburger
+            [order_quantity] => 500
+            [customerName] => batman
+            [customerEmail] => batman@gmail.com
+            [userId] => 123
+            [selling_price] => 23
+            [order_stocks] => In Stock
+        )
+
+)
+
+[08-Nov-2024 10:58:23 Europe/Berlin] Order inserted successfully
+[08-Nov-2024 11:00:22 Europe/Berlin] save_orders.php script started
+[08-Nov-2024 11:00:22 Europe/Berlin] Database connection successful
+[08-Nov-2024 11:00:22 Europe/Berlin] User ID: 11
+[08-Nov-2024 11:00:22 Europe/Berlin] Received input: [{"prod_ID":"31","prod_name":"Batmobile","order_quantity":"5","customerName":"batman","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"232","order_stocks":"In Stock"}]
+[08-Nov-2024 11:00:22 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 31
+            [prod_name] => Batmobile
+            [order_quantity] => 5
+            [customerName] => batman
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 232
+            [order_stocks] => In Stock
+        )
+
+)
+
+[08-Nov-2024 11:00:22 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 04:31:02 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 04:31:02 Europe/Berlin] Database connection successful
+[17-Nov-2024 04:31:02 Europe/Berlin] User ID: 9
+[17-Nov-2024 04:31:02 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant+Glow+Foundation","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"29","order_stocks":"In Stock"}]
+[17-Nov-2024 04:31:02 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant+Glow+Foundation
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 29
+            [order_stocks] => In Stock
+        )
+
+)
+
+[17-Nov-2024 04:31:02 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 04:32:47 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 04:32:47 Europe/Berlin] Database connection successful
+[17-Nov-2024 04:32:47 Europe/Berlin] User ID: 9
+[17-Nov-2024 04:32:47 Europe/Berlin] Received input: [{"prod_ID":"42","prod_name":"Refreshing+Makeup+Remover+Wipes","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"8.99","order_stocks":"In Stock"}]
+[17-Nov-2024 04:32:47 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 42
+            [prod_name] => Refreshing+Makeup+Remover+Wipes
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 8.99
+            [order_stocks] => In Stock
+        )
+
+)
+
+[17-Nov-2024 04:32:47 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 04:45:35 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 04:45:35 Europe/Berlin] Database connection successful
+[17-Nov-2024 04:45:35 Europe/Berlin] User ID: 9
+[17-Nov-2024 04:45:35 Europe/Berlin] Received input: [{"prod_ID":"24","prod_name":"Lipstick","order_quantity":"2","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"299","order_stocks":"In Stock"}]
+[17-Nov-2024 04:45:35 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 24
+            [prod_name] => Lipstick
+            [order_quantity] => 2
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 299
+            [order_stocks] => In Stock
+        )
+
+)
+
+[17-Nov-2024 04:45:35 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 04:48:50 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 04:48:50 Europe/Berlin] Database connection successful
+[17-Nov-2024 04:48:50 Europe/Berlin] User ID: 9
+[17-Nov-2024 04:48:50 Europe/Berlin] Received input: [{"prod_ID":"42","prod_name":"Refreshing+Makeup+Remover+Wipes","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"8.99","order_stocks":"In Stock"}]
+[17-Nov-2024 04:48:50 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 42
+            [prod_name] => Refreshing+Makeup+Remover+Wipes
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 8.99
+            [order_stocks] => In Stock
+        )
+
+)
+
+[17-Nov-2024 04:48:50 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 05:06:04 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 05:06:04 Europe/Berlin] Database connection successful
+[17-Nov-2024 05:06:04 Europe/Berlin] User ID: 9
+[17-Nov-2024 05:06:04 Europe/Berlin] Received input: [{"prod_ID":"41","prod_name":"Ultimate+Brow+Gel","order_quantity":"2","customerName":"rlaey","customerEmail":"askjdfaj@gmail.com","userId":"123","selling_price":"14.99","order_stocks":"In Stock"}]
+[17-Nov-2024 05:06:04 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 41
+            [prod_name] => Ultimate+Brow+Gel
+            [order_quantity] => 2
+            [customerName] => rlaey
+            [customerEmail] => askjdfaj@gmail.com
+            [userId] => 123
+            [selling_price] => 14.99
+            [order_stocks] => In Stock
+        )
+
+)
+
+[17-Nov-2024 05:06:04 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 05:07:27 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 05:07:27 Europe/Berlin] Database connection successful
+[17-Nov-2024 05:07:27 Europe/Berlin] User ID: 9
+[17-Nov-2024 05:07:27 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"2","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"29.99","order_stocks":"In Stock"}]
+[17-Nov-2024 05:07:27 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 2
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 29.99
+            [order_stocks] => In Stock
+        )
+
+)
+
+[17-Nov-2024 05:07:27 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 05:35:50 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 05:35:50 Europe/Berlin] Database connection successful
+[17-Nov-2024 05:35:50 Europe/Berlin] User ID: 9
+[17-Nov-2024 05:35:50 Europe/Berlin] Missing required fields
+[17-Nov-2024 05:36:00 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 05:36:00 Europe/Berlin] Database connection successful
+[17-Nov-2024 05:36:00 Europe/Berlin] User ID: 9
+[17-Nov-2024 05:36:00 Europe/Berlin] Missing required fields
+[17-Nov-2024 05:39:43 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 05:39:43 Europe/Berlin] Database connection successful
+[17-Nov-2024 05:39:43 Europe/Berlin] User ID: 9
+[17-Nov-2024 05:39:43 Europe/Berlin] Missing required fields
+[17-Nov-2024 05:40:16 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 05:40:16 Europe/Berlin] Database connection successful
+[17-Nov-2024 05:40:16 Europe/Berlin] User ID: 9
+[17-Nov-2024 05:40:16 Europe/Berlin] Missing required fields
+[17-Nov-2024 05:40:19 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 05:40:19 Europe/Berlin] Database connection successful
+[17-Nov-2024 05:40:19 Europe/Berlin] User ID: 9
+[17-Nov-2024 05:40:19 Europe/Berlin] Missing required fields
+[17-Nov-2024 05:40:34 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 05:40:34 Europe/Berlin] Database connection successful
+[17-Nov-2024 05:40:34 Europe/Berlin] User ID: 9
+[17-Nov-2024 05:40:34 Europe/Berlin] Missing required fields
+[17-Nov-2024 05:41:28 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 05:41:28 Europe/Berlin] Database connection successful
+[17-Nov-2024 05:41:28 Europe/Berlin] User ID: 9
+[17-Nov-2024 05:41:28 Europe/Berlin] Received customerName: rhaleigh, customerEmail: rhaleighp%40gmail.com, notes: 
+[17-Nov-2024 05:41:28 Europe/Berlin] Received orderDetails: Array
+(
+)
+
+[17-Nov-2024 05:41:28 Europe/Berlin] Missing required fields
+[17-Nov-2024 05:43:30 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 05:43:30 Europe/Berlin] Database connection successful
+[17-Nov-2024 05:43:30 Europe/Berlin] User ID: 9
+[17-Nov-2024 05:43:30 Europe/Berlin] Received customerName: rhaleigh, customerEmail: rhaleighp%40gmail.com, notes: 
+[17-Nov-2024 05:43:30 Europe/Berlin] Received orderDetails: Array
+(
+)
+
+[17-Nov-2024 05:43:30 Europe/Berlin] Missing required fields
+[17-Nov-2024 06:11:36 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 06:11:36 Europe/Berlin] Database connection successful
+[17-Nov-2024 06:11:36 Europe/Berlin] User ID: 9
+[17-Nov-2024 06:11:36 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"3","customerName":"rlaey","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"29.99","total_amount":"89.97"}]
+[17-Nov-2024 06:11:36 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 3
+            [customerName] => rlaey
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 29.99
+            [total_amount] => 89.97
+        )
+
+)
+
+[17-Nov-2024 06:11:36 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 06:13:32 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 06:13:32 Europe/Berlin] Database connection successful
+[17-Nov-2024 06:13:32 Europe/Berlin] User ID: 9
+[17-Nov-2024 06:13:32 Europe/Berlin] Received input: [{"prod_ID":"42","prod_name":"Refreshing Makeup Remover Wipes","order_quantity":"5","customerName":"sda","customerEmail":"afjka@gmail.com","userId":"123","selling_price":"8","total_amount":"40.00"}]
+[17-Nov-2024 06:13:32 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 42
+            [prod_name] => Refreshing Makeup Remover Wipes
+            [order_quantity] => 5
+            [customerName] => sda
+            [customerEmail] => afjka@gmail.com
+            [userId] => 123
+            [selling_price] => 8
+            [total_amount] => 40.00
+        )
+
+)
+
+[17-Nov-2024 06:13:32 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 06:23:52 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 06:23:52 Europe/Berlin] Database connection successful
+[17-Nov-2024 06:23:52 Europe/Berlin] User ID: 9
+[17-Nov-2024 06:23:52 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"29.99","total_amount":"149.95"}]
+[17-Nov-2024 06:23:52 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 29.99
+            [total_amount] => 149.95
+        )
+
+)
+
+[17-Nov-2024 06:23:52 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 06:29:23 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 06:29:23 Europe/Berlin] Database connection successful
+[17-Nov-2024 06:29:23 Europe/Berlin] User ID: 9
+[17-Nov-2024 06:29:23 Europe/Berlin] Received input: [{"prod_ID":"41","prod_name":"Ultimate Brow Gel","order_quantity":"3","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"14.99","total_amount":"44.97"}]
+[17-Nov-2024 06:29:23 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 41
+            [prod_name] => Ultimate Brow Gel
+            [order_quantity] => 3
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 14.99
+            [total_amount] => 44.97
+        )
+
+)
+
+[17-Nov-2024 06:29:23 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 07:02:41 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:02:41 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:02:41 Europe/Berlin] User ID: 9
+[17-Nov-2024 07:02:41 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","selling_price":"29.99","total_amount":"149.95"}]
+[17-Nov-2024 07:02:41 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [selling_price] => 29.99
+            [total_amount] => 149.95
+        )
+
+)
+
+[17-Nov-2024 07:02:41 Europe/Berlin] Missing fields: userId
+[17-Nov-2024 07:02:45 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:02:45 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:02:45 Europe/Berlin] User ID: 9
+[17-Nov-2024 07:02:45 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","selling_price":"29.99","total_amount":"149.95"}]
+[17-Nov-2024 07:02:45 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [selling_price] => 29.99
+            [total_amount] => 149.95
+        )
+
+)
+
+[17-Nov-2024 07:02:45 Europe/Berlin] Missing fields: userId
+[17-Nov-2024 07:03:01 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:03:01 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:03:01 Europe/Berlin] User ID: 9
+[17-Nov-2024 07:03:01 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","selling_price":"29.99","total_amount":"149.95"}]
+[17-Nov-2024 07:03:01 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [selling_price] => 29.99
+            [total_amount] => 149.95
+        )
+
+)
+
+[17-Nov-2024 07:03:01 Europe/Berlin] Missing fields: userId
+[17-Nov-2024 07:03:49 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:03:49 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:03:49 Europe/Berlin] User ID: 9
+[17-Nov-2024 07:03:49 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","selling_price":"29.99","total_amount":"149.95"}]
+[17-Nov-2024 07:03:49 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [selling_price] => 29.99
+            [total_amount] => 149.95
+        )
+
+)
+
+[17-Nov-2024 07:03:49 Europe/Berlin] Missing fields: userId
+[17-Nov-2024 07:04:53 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:04:53 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:04:53 Europe/Berlin] User ID: 9
+[17-Nov-2024 07:04:53 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","selling_price":"29.99","total_amount":"149.95"}]
+[17-Nov-2024 07:04:53 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [selling_price] => 29.99
+            [total_amount] => 149.95
+        )
+
+)
+
+[17-Nov-2024 07:04:53 Europe/Berlin] Missing fields: userId
+[17-Nov-2024 07:05:03 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:05:03 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:05:03 Europe/Berlin] User ID: 9
+[17-Nov-2024 07:05:03 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","selling_price":"29.99","total_amount":"149.95"}]
+[17-Nov-2024 07:05:03 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [selling_price] => 29.99
+            [total_amount] => 149.95
+        )
+
+)
+
+[17-Nov-2024 07:05:03 Europe/Berlin] Missing fields: userId
+[17-Nov-2024 07:05:29 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:05:29 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:05:29 Europe/Berlin] User ID: 9
+[17-Nov-2024 07:05:29 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"29.99","total_amount":"149.95"}]
+[17-Nov-2024 07:05:29 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 29.99
+            [total_amount] => 149.95
+        )
+
+)
+
+[17-Nov-2024 07:05:29 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 07:06:36 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:06:36 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:06:36 Europe/Berlin] User ID: 9
+[17-Nov-2024 07:06:36 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"5","customerName":"asda","customerEmail":"rhaleigh@gmail.com","selling_price":"29.99","total_amount":"149.95"}]
+[17-Nov-2024 07:06:36 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 5
+            [customerName] => asda
+            [customerEmail] => rhaleigh@gmail.com
+            [selling_price] => 29.99
+            [total_amount] => 149.95
+        )
+
+)
+
+[17-Nov-2024 07:06:36 Europe/Berlin] Missing fields: userId
+[17-Nov-2024 07:07:05 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:07:05 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:07:05 Europe/Berlin] User ID: 9
+[17-Nov-2024 07:07:05 Europe/Berlin] Received input: [{"prod_ID":"42","prod_name":"Refreshing Makeup Remover Wipes","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"8","total_amount":"40.00"}]
+[17-Nov-2024 07:07:05 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 42
+            [prod_name] => Refreshing Makeup Remover Wipes
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 8
+            [total_amount] => 40.00
+        )
+
+)
+
+[17-Nov-2024 07:07:05 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 07:29:38 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:29:38 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:29:38 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp%40gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:29:38 Europe/Berlin] Transaction failed: Unknown column 'customer_name' in 'field list'
+[17-Nov-2024 07:29:38 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 98
+[17-Nov-2024 07:29:38 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:98
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 98
+[17-Nov-2024 07:31:20 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:31:20 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:31:20 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp%40gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 40
+                    [productName] => Nourishing Lip Balm
+                    [orderQuantity] => 5
+                    [sellingPrice] => 9.99
+                    [totalAmount] => 49.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:31:20 Europe/Berlin] Transaction failed: Unknown column 'customer_name' in 'field list'
+[17-Nov-2024 07:31:20 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 98
+[17-Nov-2024 07:31:20 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:98
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 98
+[17-Nov-2024 07:31:25 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:31:25 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:31:25 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp%40gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 40
+                    [productName] => Nourishing Lip Balm
+                    [orderQuantity] => 5
+                    [sellingPrice] => 9.99
+                    [totalAmount] => 49.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:31:25 Europe/Berlin] Transaction failed: Unknown column 'customer_name' in 'field list'
+[17-Nov-2024 07:31:25 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 98
+[17-Nov-2024 07:31:25 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:98
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 98
+[17-Nov-2024 07:31:34 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:31:34 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:31:34 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp%40gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 40
+                    [productName] => Nourishing Lip Balm
+                    [orderQuantity] => 5
+                    [sellingPrice] => 9.99
+                    [totalAmount] => 49.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:31:34 Europe/Berlin] Transaction failed: Unknown column 'customer_name' in 'field list'
+[17-Nov-2024 07:31:34 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 98
+[17-Nov-2024 07:31:34 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:98
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 98
+[17-Nov-2024 07:33:01 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:33:01 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:33:01 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp%40gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:33:45 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:33:45 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:33:45 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp%40gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:38:06 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:38:06 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:38:06 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:38:06 Europe/Berlin] Transaction failed: Unknown column 'customer_name' in 'field list'
+[17-Nov-2024 07:38:06 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 110
+[17-Nov-2024 07:38:06 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:110
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 110
+[17-Nov-2024 07:40:56 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:40:56 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:40:56 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:40:56 Europe/Berlin] Transaction failed: Cannot add or update a child row: a foreign key constraint fails (`stockup`.`orders`, CONSTRAINT `orders_ibfk_1` FOREIGN KEY (`userId`) REFERENCES `users` (`ID`) ON DELETE CASCADE ON UPDATE CASCADE)
+[17-Nov-2024 07:40:56 Europe/Berlin] PHP Warning:  Undefined variable $itemStmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 113
+[17-Nov-2024 07:40:56 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:113
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 113
+[17-Nov-2024 07:43:11 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:43:11 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:43:11 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:43:11 Europe/Berlin] Transaction failed: Unknown column 'order_items' in 'field list'
+[17-Nov-2024 07:43:11 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 106
+[17-Nov-2024 07:43:11 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:106
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 106
+[17-Nov-2024 07:43:15 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:43:15 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:43:15 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:43:15 Europe/Berlin] Transaction failed: Unknown column 'order_items' in 'field list'
+[17-Nov-2024 07:43:15 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 106
+[17-Nov-2024 07:43:15 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:106
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 106
+[17-Nov-2024 07:44:12 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 07:44:12 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:44:12 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:44:12 Europe/Berlin] Transaction failed: Unknown column 'order_items' in 'field list'
+[17-Nov-2024 07:44:12 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 107
+[17-Nov-2024 07:44:12 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:107
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 107
+[17-Nov-2024 07:45:32 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 07:45:32 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:45:32 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:45:32 Europe/Berlin] Transaction failed: Unknown column 'order_items' in 'field list'
+[17-Nov-2024 07:45:32 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 100
+[17-Nov-2024 07:45:32 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:100
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 100
+[17-Nov-2024 07:45:36 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 07:45:36 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:45:36 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:45:36 Europe/Berlin] Transaction failed: Unknown column 'order_items' in 'field list'
+[17-Nov-2024 07:45:36 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 100
+[17-Nov-2024 07:45:36 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:100
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 100
+[17-Nov-2024 07:46:47 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 07:46:47 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:46:47 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:46:47 Europe/Berlin] Transaction failed: Unknown column 'order_items' in 'field list'
+[17-Nov-2024 07:46:47 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 100
+[17-Nov-2024 07:46:47 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:100
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 100
+[17-Nov-2024 07:50:20 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 07:50:20 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:50:20 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:51:37 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 07:51:37 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:51:37 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:51:41 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 07:51:41 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:51:41 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:53:07 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 07:53:07 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:53:07 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [prodName] => undefined
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [prodName] => undefined
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:53:07 Europe/Berlin] Transaction failed: Unknown column 'order_items' in 'field list'
+[17-Nov-2024 07:53:07 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 100
+[17-Nov-2024 07:53:07 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:100
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 100
+[17-Nov-2024 07:53:18 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 07:53:18 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:53:18 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:55:05 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 07:55:05 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:55:05 Europe/Berlin] Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [totalAmount] => 74.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8.00
+                    [totalAmount] => 40.00
+                )
+
+        )
+
+)
+
+[17-Nov-2024 07:56:56 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 07:56:56 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:56:56 Europe/Berlin] Received data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":"5","sellingPrice":"14.99","totalAmount":"74.95"},{"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":"5","sellingPrice":"8.00","totalAmount":"40.00"}]}
+[17-Nov-2024 07:56:56 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 41
+    [productName] => Ultimate Brow Gel
+    [orderQuantity] => 5
+    [sellingPrice] => 14.99
+    [totalAmount] => 74.95
+)
+
+[17-Nov-2024 07:57:00 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 07:57:00 Europe/Berlin] Database connection successful
+[17-Nov-2024 07:57:00 Europe/Berlin] Received data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":"5","sellingPrice":"14.99","totalAmount":"74.95"},{"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":"5","sellingPrice":"8.00","totalAmount":"40.00"}]}
+[17-Nov-2024 07:57:00 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 41
+    [productName] => Ultimate Brow Gel
+    [orderQuantity] => 5
+    [sellingPrice] => 14.99
+    [totalAmount] => 74.95
+)
+
+[17-Nov-2024 08:02:53 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 08:02:53 Europe/Berlin] Database connection successful
+[17-Nov-2024 08:02:53 Europe/Berlin] Received data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":"5","sellingPrice":"14.99","totalAmount":"74.95"},{"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":"5","sellingPrice":"8.00","totalAmount":"40.00"}]}
+[17-Nov-2024 08:02:53 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 41
+    [productName] => Ultimate Brow Gel
+    [orderQuantity] => 5
+    [sellingPrice] => 14.99
+    [totalAmount] => 74.95
+)
+
+[17-Nov-2024 08:02:56 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 08:02:56 Europe/Berlin] Database connection successful
+[17-Nov-2024 08:02:56 Europe/Berlin] Received data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":"5","sellingPrice":"14.99","totalAmount":"74.95"},{"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":"5","sellingPrice":"8.00","totalAmount":"40.00"}]}
+[17-Nov-2024 08:02:56 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 41
+    [productName] => Ultimate Brow Gel
+    [orderQuantity] => 5
+    [sellingPrice] => 14.99
+    [totalAmount] => 74.95
+)
+
+[17-Nov-2024 08:06:58 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 08:06:58 Europe/Berlin] Database connection successful
+[17-Nov-2024 08:06:58 Europe/Berlin] Received data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":"5","sellingPrice":"14.99","totalAmount":"74.95"},{"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":"5","sellingPrice":"8.00","totalAmount":"40.00"}]}
+[17-Nov-2024 08:06:58 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 41
+    [productName] => Ultimate Brow Gel
+    [orderQuantity] => 5
+    [sellingPrice] => 14.99
+    [totalAmount] => 74.95
+)
+
+[17-Nov-2024 08:07:17 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 08:07:17 Europe/Berlin] Database connection successful
+[17-Nov-2024 08:07:17 Europe/Berlin] Received data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":"5","sellingPrice":"14.99","totalAmount":"74.95"},{"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":"5","sellingPrice":"8.00","totalAmount":"40.00"}]}
+[17-Nov-2024 08:07:17 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 41
+    [productName] => Ultimate Brow Gel
+    [orderQuantity] => 5
+    [sellingPrice] => 14.99
+    [totalAmount] => 74.95
+)
+
+[17-Nov-2024 08:09:55 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 08:09:55 Europe/Berlin] Database connection successful
+[17-Nov-2024 08:09:55 Europe/Berlin] Received data: {"customerName":"rhaleighh","customerEmail":"rhaleighprds@gmail.com","orders":[{"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"totalAmount":"74.95"},{"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"totalAmount":"40.00"}]}
+[17-Nov-2024 08:09:55 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 41
+    [productName] => Ultimate Brow Gel
+    [orderQuantity] => 5
+    [sellingPrice] => 14.99
+    [totalAmount] => 74.95
+)
+
+[17-Nov-2024 08:09:55 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 42
+    [productName] => Refreshing Makeup Remover Wipes
+    [orderQuantity] => 5
+    [sellingPrice] => 8
+    [totalAmount] => 40.00
+)
+
+[17-Nov-2024 08:09:55 Europe/Berlin] Transaction failed: Unknown column 'order_items' in 'field list'
+[17-Nov-2024 08:09:55 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 117
+[17-Nov-2024 08:09:55 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:117
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 117
+[17-Nov-2024 08:11:17 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 08:11:17 Europe/Berlin] Database connection successful
+[17-Nov-2024 08:11:17 Europe/Berlin] Received data: {"customerName":"rhaleighh","customerEmail":"rhaleighprds@gmail.com","orders":[{"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"totalAmount":"74.95"},{"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"totalAmount":"40.00"}]}
+[17-Nov-2024 08:11:17 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 41
+    [productName] => Ultimate Brow Gel
+    [orderQuantity] => 5
+    [sellingPrice] => 14.99
+    [totalAmount] => 74.95
+)
+
+[17-Nov-2024 08:11:17 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 42
+    [productName] => Refreshing Makeup Remover Wipes
+    [orderQuantity] => 5
+    [sellingPrice] => 8
+    [totalAmount] => 40.00
+)
+
+[17-Nov-2024 08:11:17 Europe/Berlin] Transaction failed: Unknown column 'order_items' in 'field list'
+[17-Nov-2024 08:11:17 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 117
+[17-Nov-2024 08:11:17 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:117
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 117
+[17-Nov-2024 08:15:38 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 08:15:38 Europe/Berlin] Database connection successful
+[17-Nov-2024 08:15:38 Europe/Berlin] PHP Warning:  Undefined array key "customerName" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 33
+[17-Nov-2024 08:15:38 Europe/Berlin] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 33
+[17-Nov-2024 08:15:38 Europe/Berlin] PHP Warning:  Undefined array key "customerEmail" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 34
+[17-Nov-2024 08:15:38 Europe/Berlin] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 34
+[17-Nov-2024 08:15:38 Europe/Berlin] PHP Warning:  Undefined array key "userId" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 35
+[17-Nov-2024 08:15:38 Europe/Berlin] PHP Warning:  Undefined array key "prod_ID" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 36
+[17-Nov-2024 08:15:38 Europe/Berlin] PHP Warning:  Undefined array key "order_quantity" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 37
+[17-Nov-2024 08:15:48 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 08:15:48 Europe/Berlin] Database connection successful
+[17-Nov-2024 08:15:48 Europe/Berlin] PHP Warning:  Undefined array key "customerName" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 33
+[17-Nov-2024 08:15:48 Europe/Berlin] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 33
+[17-Nov-2024 08:15:48 Europe/Berlin] PHP Warning:  Undefined array key "customerEmail" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 34
+[17-Nov-2024 08:15:48 Europe/Berlin] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 34
+[17-Nov-2024 08:15:48 Europe/Berlin] PHP Warning:  Undefined array key "userId" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 35
+[17-Nov-2024 08:15:48 Europe/Berlin] PHP Warning:  Undefined array key "prod_ID" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 36
+[17-Nov-2024 08:15:48 Europe/Berlin] PHP Warning:  Undefined array key "order_quantity" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 37
+[17-Nov-2024 08:15:57 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 08:15:57 Europe/Berlin] Database connection successful
+[17-Nov-2024 08:15:57 Europe/Berlin] User ID: 9
+[17-Nov-2024 08:15:57 Europe/Berlin] Received input: [{"prod_ID":"42","prod_name":"Refreshing Makeup Remover Wipes","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"8","total_amount":"40.00"}]
+[17-Nov-2024 08:15:57 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 42
+            [prod_name] => Refreshing Makeup Remover Wipes
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 8
+            [total_amount] => 40.00
+        )
+
+)
+
+[17-Nov-2024 08:15:57 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 08:16:54 Europe/Berlin] submit_sales_order.php script started
+[17-Nov-2024 08:16:54 Europe/Berlin] Database connection successful
+[17-Nov-2024 08:16:54 Europe/Berlin] Received data: {"customerName":"rhaleighh","customerEmail":"rhaleighprds@gmail.com","orders":[{"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":5,"sellingPrice":19.99,"totalAmount":"99.95"},{"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":5,"sellingPrice":24.99,"totalAmount":"124.95"},{"prodId":"36","productName":"Silk Finish Eyeshadow Quad","orderQuantity":5,"sellingPrice":22.99,"totalAmount":"114.95"},{"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":5,"sellingPrice":15.99,"totalAmount":"79.95"},{"prodId":"38","productName":"Long-Lasting Eyeliner Pen","orderQuantity":5,"sellingPrice":12.99,"totalAmount":"64.95"},{"prodId":"39","productName":"Flawless Concealer Stick","orderQuantity":5,"sellingPrice":17.99,"totalAmount":"89.95"},{"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"totalAmount":"49.95"},{"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"totalAmount":"74.95"},{"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"totalAmount":"40.00"}]}
+[17-Nov-2024 08:16:54 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 34
+    [productName] => Velvet Matte Lipstick
+    [orderQuantity] => 5
+    [sellingPrice] => 19.99
+    [totalAmount] => 99.95
+)
+
+[17-Nov-2024 08:16:54 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 35
+    [productName] => Luminous Highlighter Palette
+    [orderQuantity] => 5
+    [sellingPrice] => 24.99
+    [totalAmount] => 124.95
+)
+
+[17-Nov-2024 08:16:54 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 36
+    [productName] => Silk Finish Eyeshadow Quad
+    [orderQuantity] => 5
+    [sellingPrice] => 22.99
+    [totalAmount] => 114.95
+)
+
+[17-Nov-2024 08:16:54 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 37
+    [productName] => Hydrating Face Mist
+    [orderQuantity] => 5
+    [sellingPrice] => 15.99
+    [totalAmount] => 79.95
+)
+
+[17-Nov-2024 08:16:54 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 38
+    [productName] => Long-Lasting Eyeliner Pen
+    [orderQuantity] => 5
+    [sellingPrice] => 12.99
+    [totalAmount] => 64.95
+)
+
+[17-Nov-2024 08:16:54 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 39
+    [productName] => Flawless Concealer Stick
+    [orderQuantity] => 5
+    [sellingPrice] => 17.99
+    [totalAmount] => 89.95
+)
+
+[17-Nov-2024 08:16:54 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 40
+    [productName] => Nourishing Lip Balm
+    [orderQuantity] => 5
+    [sellingPrice] => 9.99
+    [totalAmount] => 49.95
+)
+
+[17-Nov-2024 08:16:54 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 41
+    [productName] => Ultimate Brow Gel
+    [orderQuantity] => 5
+    [sellingPrice] => 14.99
+    [totalAmount] => 74.95
+)
+
+[17-Nov-2024 08:16:54 Europe/Berlin] Processing order: Array
+(
+    [prodId] => 42
+    [productName] => Refreshing Makeup Remover Wipes
+    [orderQuantity] => 5
+    [sellingPrice] => 8
+    [totalAmount] => 40.00
+)
+
+[17-Nov-2024 08:16:54 Europe/Berlin] Transaction failed: Unknown column 'order_items' in 'field list'
+[17-Nov-2024 08:16:54 Europe/Berlin] PHP Warning:  Undefined variable $stmt in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 117
+[17-Nov-2024 08:16:54 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function close() on null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:117
+Stack trace:
+#0 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 117
+[17-Nov-2024 08:38:01 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 08:38:01 Europe/Berlin] User ID: 9
+[17-Nov-2024 08:38:01 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')' at line 1 in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:48
+Stack trace:
+#0 C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php(48): mysqli->prepare('SELECT prod_ID,...')
+#1 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 48
+[17-Nov-2024 08:38:30 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 08:38:30 Europe/Berlin] User ID: 9
+[17-Nov-2024 08:38:30 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')' at line 1 in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:48
+Stack trace:
+#0 C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php(48): mysqli->prepare('SELECT prod_ID,...')
+#1 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 48
+[17-Nov-2024 08:38:54 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 08:38:54 Europe/Berlin] User ID: 9
+[17-Nov-2024 08:38:54 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')' at line 1 in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:48
+Stack trace:
+#0 C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php(48): mysqli->prepare('SELECT prod_ID,...')
+#1 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 48
+[17-Nov-2024 08:39:04 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 08:39:04 Europe/Berlin] User ID: 9
+[17-Nov-2024 08:39:04 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')' at line 1 in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:48
+Stack trace:
+#0 C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php(48): mysqli->prepare('SELECT prod_ID,...')
+#1 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 48
+[17-Nov-2024 08:40:59 Europe/Berlin] PHP Warning:  Undefined array key "prod_ID" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 35
+[17-Nov-2024 08:40:59 Europe/Berlin] PHP Warning:  Undefined array key "prod_name" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 36
+[17-Nov-2024 08:40:59 Europe/Berlin] PHP Warning:  Undefined array key "order_quantity" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 37
+[17-Nov-2024 08:40:59 Europe/Berlin] PHP Warning:  Undefined array key "selling_price" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 38
+[17-Nov-2024 08:40:59 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'prod_ID' cannot be null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:44
+Stack trace:
+#0 C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php(44): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 44
+[17-Nov-2024 08:42:06 Europe/Berlin] PHP Warning:  Undefined array key "prod_ID" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 35
+[17-Nov-2024 08:42:06 Europe/Berlin] PHP Warning:  Undefined array key "prod_name" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 36
+[17-Nov-2024 08:42:06 Europe/Berlin] PHP Warning:  Undefined array key "order_quantity" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 37
+[17-Nov-2024 08:42:06 Europe/Berlin] PHP Warning:  Undefined array key "selling_price" in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 38
+[17-Nov-2024 08:42:06 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'prod_ID' cannot be null in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:44
+Stack trace:
+#0 C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php(44): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 44
+[17-Nov-2024 08:55:02 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`stockup`.`orders`, CONSTRAINT `orders_ibfk_1` FOREIGN KEY (`userId`) REFERENCES `users` (`ID`) ON DELETE CASCADE ON UPDATE CASCADE) in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:53
+Stack trace:
+#0 C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php(53): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 53
+[17-Nov-2024 08:55:17 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`stockup`.`orders`, CONSTRAINT `orders_ibfk_1` FOREIGN KEY (`userId`) REFERENCES `users` (`ID`) ON DELETE CASCADE ON UPDATE CASCADE) in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:53
+Stack trace:
+#0 C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php(53): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 53
+[17-Nov-2024 09:04:36 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`stockup`.`orders`, CONSTRAINT `orders_ibfk_1` FOREIGN KEY (`userId`) REFERENCES `users` (`ID`) ON DELETE CASCADE ON UPDATE CASCADE) in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php:53
+Stack trace:
+#0 C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php(53): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 53
+[17-Nov-2024 10:18:12 Europe/Berlin] Database connection successful
+[17-Nov-2024 10:18:12 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:19:31 Europe/Berlin] Database connection successful
+[17-Nov-2024 10:19:31 Europe/Berlin] User ID: 9
+[17-Nov-2024 10:19:31 Europe/Berlin] Missing required fields: customerName, customerEmail, or orders.
+[17-Nov-2024 10:19:38 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 10:19:38 Europe/Berlin] Database connection successful
+[17-Nov-2024 10:19:38 Europe/Berlin] User ID: 9
+[17-Nov-2024 10:19:38 Europe/Berlin] Received input: [{"prod_ID":"36","prod_name":"Silk Finish Eyeshadow Quad","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"22.99","total_amount":"114.95"}]
+[17-Nov-2024 10:19:38 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 36
+            [prod_name] => Silk Finish Eyeshadow Quad
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 22.99
+            [total_amount] => 114.95
+        )
+
+)
+
+[17-Nov-2024 10:19:38 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 10:20:24 Europe/Berlin] Database connection successful
+[17-Nov-2024 10:20:24 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:23:23 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":1,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:23:23 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:23:23 Europe/Berlin] Order Data: {"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":1,"sellingPrice":8,"orderStocks":"In Stock"}
+[17-Nov-2024 10:23:23 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:25:17 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:25:17 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:25:17 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:32:13 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh%20paradero","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"39","productName":"Flawless Concealer Stick","orderQuantity":5,"sellingPrice":17.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:32:13 Europe/Berlin] Order Data: {"userId":11,"prodId":"39","productName":"Flawless Concealer Stick","orderQuantity":5,"sellingPrice":17.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:32:13 Europe/Berlin] Order is missing required fields: {"userId":11,"prodId":"39","productName":"Flawless Concealer Stick","orderQuantity":5,"sellingPrice":17.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:32:13 Europe/Berlin] Error during transaction: Order is missing required fields.
+[17-Nov-2024 10:32:28 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh%20paradero","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":1,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:32:28 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:32:28 Europe/Berlin] Order is missing required fields: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:32:28 Europe/Berlin] Error during transaction: Order is missing required fields.
+[17-Nov-2024 10:34:29 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh%20paradero","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":1,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:34:29 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:34:29 Europe/Berlin] PHP Warning:  Undefined variable $order_quantity in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 67
+[17-Nov-2024 10:34:29 Europe/Berlin] PHP Warning:  Undefined variable $selling_price in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 67
+[17-Nov-2024 10:34:29 Europe/Berlin] Order Data: {"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":1,"sellingPrice":8,"orderStocks":"In Stock"}
+[17-Nov-2024 10:34:29 Europe/Berlin] PHP Warning:  Undefined variable $order_quantity in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 67
+[17-Nov-2024 10:34:29 Europe/Berlin] PHP Warning:  Undefined variable $selling_price in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 67
+[17-Nov-2024 10:34:29 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:35:20 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh%20paradero","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":1,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:35:20 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:35:20 Europe/Berlin] Order Data: {"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":1,"sellingPrice":8,"orderStocks":"In Stock"}
+[17-Nov-2024 10:35:20 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:36:01 Europe/Berlin] Incoming Data: {"customerName":"shawn","customerEmail":"adfa@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:36:01 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:36:01 Europe/Berlin] Order Data: {"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}
+[17-Nov-2024 10:36:01 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:36:35 Europe/Berlin] Incoming Data: {"customerName":"shawn","customerEmail":"ajfa@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:36:35 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:36:35 Europe/Berlin] Order Data: {"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}
+[17-Nov-2024 10:36:35 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:37:35 Europe/Berlin] Incoming Data: {"customerName":"shawn","customerEmail":"ajfa@gmail.com","orders":[{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":5,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":5,"sellingPrice":24.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:37:35 Europe/Berlin] Order Data: {"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":5,"sellingPrice":19.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:37:35 Europe/Berlin] Order Data: {"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":5,"sellingPrice":24.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:37:35 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:38:07 Europe/Berlin] Incoming Data: {"customerName":"shawn","customerEmail":"ajfa@gmail.com","orders":[{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":5,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":5,"sellingPrice":24.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:38:07 Europe/Berlin] Order Data: {"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":5,"sellingPrice":19.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:38:07 Europe/Berlin] Order Data: {"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":5,"sellingPrice":24.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:38:07 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:39:14 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"ajfa@gmail.com","orders":[{"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:39:14 Europe/Berlin] Order Data: {"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:39:14 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:39:14 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:39:44 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":6,"sellingPrice":9.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:39:44 Europe/Berlin] Order Data: {"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":6,"sellingPrice":9.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:39:44 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:39:44 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:40:51 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 10:40:51 Europe/Berlin] Database connection successful
+[17-Nov-2024 10:40:51 Europe/Berlin] User ID: 9
+[17-Nov-2024 10:40:51 Europe/Berlin] Received input: {"customerName":"shawn","customerEmail":"ajfa@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:40:51 Europe/Berlin] Decoded data: Array
+(
+    [customerName] => shawn
+    [customerEmail] => ajfa@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [orderStocks] => In Stock
+                )
+
+            [1] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8
+                    [orderStocks] => In Stock
+                )
+
+        )
+
+)
+
+[17-Nov-2024 10:40:51 Europe/Berlin] Missing fields: customerName, customerEmail, userId, prod_ID, prod_name, order_quantity, selling_price
+[17-Nov-2024 10:41:56 Europe/Berlin] Incoming Data: {"customerName":"shawn","customerEmail":"ajfa@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:41:56 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:41:56 Europe/Berlin] Order Data: {"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}
+[17-Nov-2024 10:41:56 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:43:33 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:43:33 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:43:33 Europe/Berlin] Order Data: {"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}
+[17-Nov-2024 10:43:33 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:52:31 Europe/Berlin] User not logged in or userId is missing.
+[17-Nov-2024 10:52:50 Europe/Berlin] User not logged in or userId is missing.
+[17-Nov-2024 10:54:13 Europe/Berlin] PHP Warning:  Undefined variable $loggedInUserId in C:\xamppp\htdocs\NUNU\Orders\submit_sales_order.php on line 13
+[17-Nov-2024 10:54:13 Europe/Berlin] User not logged in or userId is missing.
+[17-Nov-2024 10:54:37 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:54:37 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:54:37 Europe/Berlin] Order Data: {"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}
+[17-Nov-2024 10:54:37 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 10:56:38 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh%20paradero","customerEmail":"ajfa@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:56:38 Europe/Berlin] User ID: 9
+[17-Nov-2024 10:56:38 Europe/Berlin] Received input: {"customerName":"rhaleigh%20paradero","customerEmail":"ajfa@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 10:56:38 Europe/Berlin] Decoded data: Array
+(
+    [customerName] => rhaleigh%20paradero
+    [customerEmail] => ajfa@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [orderStocks] => In Stock
+                )
+
+            [1] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 5
+                    [sellingPrice] => 8
+                    [orderStocks] => In Stock
+                )
+
+        )
+
+)
+
+[17-Nov-2024 10:56:38 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 10:56:38 Europe/Berlin] Order Data: {"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":5,"sellingPrice":8,"orderStocks":"In Stock"}
+[17-Nov-2024 10:56:38 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:04:58 Europe/Berlin] Incoming Data: {"customerName":"rhaleighh paradero","customerEmail":"rhaleighprds@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":4,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:04:58 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:04:58 Europe/Berlin] Received input: {"customerName":"rhaleighh paradero","customerEmail":"rhaleighprds@gmail.com","orders":[{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":4,"sellingPrice":8,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:04:58 Europe/Berlin] Decoded data: Array
+(
+    [customerName] => rhaleighh paradero
+    [customerEmail] => rhaleighprds@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [orderStocks] => In Stock
+                )
+
+            [1] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 42
+                    [productName] => Refreshing Makeup Remover Wipes
+                    [orderQuantity] => 4
+                    [sellingPrice] => 8
+                    [orderStocks] => In Stock
+                )
+
+        )
+
+)
+
+[17-Nov-2024 11:04:58 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:04:58 Europe/Berlin] Order Data: {"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":4,"sellingPrice":8,"orderStocks":"In Stock"}
+[17-Nov-2024 11:04:58 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:07:51 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:07:51 Europe/Berlin] Incoming Data: {"customerName":"shawn nigga","customerEmail":"adfa@gmail.com","orders":[{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":5,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":5,"sellingPrice":24.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:07:51 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:09:02 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:09:02 Europe/Berlin] Incoming Data: {"customerName":"shawn nigga","customerEmail":"ajfa@gmail.com","orders":[{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":5,"sellingPrice":24.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"36","productName":"Silk Finish Eyeshadow Quad","orderQuantity":5,"sellingPrice":22.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:09:02 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:11:04 Europe/Berlin] Incoming Data: {"customerName":"rhaleighh paradero","customerEmail":"rhaleighprds@gmail.com","orders":[{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:11:04 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:11:04 Europe/Berlin] Received input: {"customerName":"rhaleighh paradero","customerEmail":"rhaleighprds@gmail.com","orders":[{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:11:04 Europe/Berlin] Decoded data: Array
+(
+    [customerName] => rhaleighh paradero
+    [customerEmail] => rhaleighprds@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 34
+                    [productName] => Velvet Matte Lipstick
+                    [orderQuantity] => 10
+                    [sellingPrice] => 19.99
+                    [orderStocks] => In Stock
+                )
+
+            [1] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 35
+                    [productName] => Luminous Highlighter Palette
+                    [orderQuantity] => 10
+                    [sellingPrice] => 24.99
+                    [orderStocks] => In Stock
+                )
+
+        )
+
+)
+
+[17-Nov-2024 11:11:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:11:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:11:04 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:12:26 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh paradero","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:12:26 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:12:26 Europe/Berlin] Received input: {"customerName":"rhaleigh paradero","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:12:26 Europe/Berlin] Decoded data: Array
+(
+    [customerName] => rhaleigh paradero
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 34
+                    [productName] => Velvet Matte Lipstick
+                    [orderQuantity] => 10
+                    [sellingPrice] => 19.99
+                    [orderStocks] => In Stock
+                )
+
+            [1] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 35
+                    [productName] => Luminous Highlighter Palette
+                    [orderQuantity] => 10
+                    [sellingPrice] => 24.99
+                    [orderStocks] => In Stock
+                )
+
+        )
+
+)
+
+[17-Nov-2024 11:12:26 Europe/Berlin] Order Data: {"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:12:26 Europe/Berlin] Order Data: {"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:12:26 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:23:56 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 11:23:56 Europe/Berlin] Database connection successful
+[17-Nov-2024 11:23:56 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:23:56 Europe/Berlin] Received input: [{"prod_ID":"42","prod_name":"Refreshing Makeup Remover Wipes","order_quantity":"4","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"8","total_amount":"32.00"}]
+[17-Nov-2024 11:23:56 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 42
+            [prod_name] => Refreshing Makeup Remover Wipes
+            [order_quantity] => 4
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 8
+            [total_amount] => 32.00
+        )
+
+)
+
+[17-Nov-2024 11:23:56 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 11:26:10 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998},{"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"rowTotal":249.89999999999998}],"totalAmount":449.79999999999995}
+[17-Nov-2024 11:26:10 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:26:10 Europe/Berlin] Received input: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998},{"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"rowTotal":249.89999999999998}],"totalAmount":449.79999999999995}
+[17-Nov-2024 11:26:10 Europe/Berlin] Decoded data: Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 34
+                    [productName] => Velvet Matte Lipstick
+                    [orderQuantity] => 10
+                    [sellingPrice] => 19.99
+                    [rowTotal] => 199.9
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 35
+                    [productName] => Luminous Highlighter Palette
+                    [orderQuantity] => 10
+                    [sellingPrice] => 24.99
+                    [rowTotal] => 249.9
+                )
+
+        )
+
+    [totalAmount] => 449.8
+)
+
+[17-Nov-2024 11:26:10 Europe/Berlin] Order Data: {"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998}
+[17-Nov-2024 11:26:10 Europe/Berlin] Order is missing required fields: {"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998}
+[17-Nov-2024 11:26:10 Europe/Berlin] Error during transaction: Order is missing required fields.
+[17-Nov-2024 11:26:15 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998},{"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"rowTotal":249.89999999999998}],"totalAmount":449.79999999999995}
+[17-Nov-2024 11:26:15 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:26:15 Europe/Berlin] Received input: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998},{"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"rowTotal":249.89999999999998}],"totalAmount":449.79999999999995}
+[17-Nov-2024 11:26:15 Europe/Berlin] Decoded data: Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 34
+                    [productName] => Velvet Matte Lipstick
+                    [orderQuantity] => 10
+                    [sellingPrice] => 19.99
+                    [rowTotal] => 199.9
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 35
+                    [productName] => Luminous Highlighter Palette
+                    [orderQuantity] => 10
+                    [sellingPrice] => 24.99
+                    [rowTotal] => 249.9
+                )
+
+        )
+
+    [totalAmount] => 449.8
+)
+
+[17-Nov-2024 11:26:15 Europe/Berlin] Order Data: {"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998}
+[17-Nov-2024 11:26:15 Europe/Berlin] Order is missing required fields: {"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998}
+[17-Nov-2024 11:26:15 Europe/Berlin] Error during transaction: Order is missing required fields.
+[17-Nov-2024 11:27:40 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998},{"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"rowTotal":249.89999999999998}],"totalAmount":449.79999999999995}
+[17-Nov-2024 11:27:40 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:27:40 Europe/Berlin] Received input: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998},{"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"rowTotal":249.89999999999998}],"totalAmount":449.79999999999995}
+[17-Nov-2024 11:27:40 Europe/Berlin] Decoded data: Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 34
+                    [productName] => Velvet Matte Lipstick
+                    [orderQuantity] => 10
+                    [sellingPrice] => 19.99
+                    [rowTotal] => 199.9
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 35
+                    [productName] => Luminous Highlighter Palette
+                    [orderQuantity] => 10
+                    [sellingPrice] => 24.99
+                    [rowTotal] => 249.9
+                )
+
+        )
+
+    [totalAmount] => 449.8
+)
+
+[17-Nov-2024 11:27:40 Europe/Berlin] Order Data: {"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998}
+[17-Nov-2024 11:27:40 Europe/Berlin] Order is missing required fields: {"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":10,"sellingPrice":19.99,"rowTotal":199.89999999999998}
+[17-Nov-2024 11:27:40 Europe/Berlin] Error during transaction: Order is missing required fields.
+[17-Nov-2024 11:27:51 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"rowTotal":49.95},{"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"rowTotal":74.95}],"totalAmount":124.9}
+[17-Nov-2024 11:27:51 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:27:51 Europe/Berlin] Received input: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"rowTotal":49.95},{"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"rowTotal":74.95}],"totalAmount":124.9}
+[17-Nov-2024 11:27:51 Europe/Berlin] Decoded data: Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [prodId] => 40
+                    [productName] => Nourishing Lip Balm
+                    [orderQuantity] => 5
+                    [sellingPrice] => 9.99
+                    [rowTotal] => 49.95
+                )
+
+            [1] => Array
+                (
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [rowTotal] => 74.95
+                )
+
+        )
+
+    [totalAmount] => 124.9
+)
+
+[17-Nov-2024 11:27:51 Europe/Berlin] Order Data: {"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"rowTotal":49.95}
+[17-Nov-2024 11:27:51 Europe/Berlin] Order is missing required fields: {"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"rowTotal":49.95}
+[17-Nov-2024 11:27:51 Europe/Berlin] Error during transaction: Order is missing required fields.
+[17-Nov-2024 11:28:39 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:28:39 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:28:39 Europe/Berlin] Received input: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:28:39 Europe/Berlin] Decoded data: Array
+(
+    [customerName] => rhaleigh
+    [customerEmail] => rhaleighp@gmail.com
+    [orders] => Array
+        (
+            [0] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 40
+                    [productName] => Nourishing Lip Balm
+                    [orderQuantity] => 5
+                    [sellingPrice] => 9.99
+                    [orderStocks] => In Stock
+                )
+
+            [1] => Array
+                (
+                    [userId] => 11
+                    [prodId] => 41
+                    [productName] => Ultimate Brow Gel
+                    [orderQuantity] => 5
+                    [sellingPrice] => 14.99
+                    [orderStocks] => In Stock
+                )
+
+        )
+
+)
+
+[17-Nov-2024 11:28:39 Europe/Berlin] Order Data: {"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:28:39 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":5,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:28:39 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:30:57 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":5,"sellingPrice":15.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"38","productName":"Long-Lasting Eyeliner Pen","orderQuantity":5,"sellingPrice":12.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:30:57 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:30:57 Europe/Berlin] Order Data: {"userId":11,"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":5,"sellingPrice":15.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:30:57 Europe/Berlin] Error during transaction: Unknown column 'available_products' in 'field list'
+[17-Nov-2024 11:31:28 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":5,"sellingPrice":15.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"38","productName":"Long-Lasting Eyeliner Pen","orderQuantity":5,"sellingPrice":12.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:31:28 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:31:28 Europe/Berlin] Order Data: {"userId":11,"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":5,"sellingPrice":15.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:31:28 Europe/Berlin] Error during transaction: Unknown column 'available_products' in 'field list'
+[17-Nov-2024 11:32:58 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":5,"sellingPrice":15.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"38","productName":"Long-Lasting Eyeliner Pen","orderQuantity":5,"sellingPrice":12.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:32:58 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:32:58 Europe/Berlin] Order Data: {"userId":11,"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":5,"sellingPrice":15.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:32:58 Europe/Berlin] Order Data: {"userId":11,"prodId":"38","productName":"Long-Lasting Eyeliner Pen","orderQuantity":5,"sellingPrice":12.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:32:58 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:36:39 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh paradero","customerEmail":"rhaleighprds@gmail.com","orders":[{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":5,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":5,"sellingPrice":24.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:36:39 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:36:39 Europe/Berlin] Order Data: {"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":5,"sellingPrice":19.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:36:39 Europe/Berlin] Order Data: {"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":5,"sellingPrice":24.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:36:39 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:38:48 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"33","productName":"Radiant Glow Foundation","orderQuantity":5,"sellingPrice":29,"orderStocks":"In Stock"},{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":5,"sellingPrice":19.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:38:48 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:38:48 Europe/Berlin] Order Data: {"userId":11,"prodId":"33","productName":"Radiant Glow Foundation","orderQuantity":5,"sellingPrice":29,"orderStocks":"In Stock"}
+[17-Nov-2024 11:38:48 Europe/Berlin] Order Data: {"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":5,"sellingPrice":19.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:38:48 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:40:15 Europe/Berlin] Incoming Data: {"customerName":"shawn","customerEmail":"ajfa@gmail.com","orders":[{"userId":11,"prodId":"39","productName":"Flawless Concealer Stick","orderQuantity":5,"sellingPrice":17.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:40:15 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:40:15 Europe/Berlin] Order Data: {"userId":11,"prodId":"39","productName":"Flawless Concealer Stick","orderQuantity":5,"sellingPrice":17.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:40:15 Europe/Berlin] Order Data: {"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":5,"sellingPrice":9.99,"orderStocks":"In Stock"}
+[17-Nov-2024 11:40:15 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:40:32 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 11:40:32 Europe/Berlin] Database connection successful
+[17-Nov-2024 11:40:32 Europe/Berlin] User ID: 9
+[17-Nov-2024 11:40:32 Europe/Berlin] Received input: [{"prod_ID":"36","prod_name":"Silk Finish Eyeshadow Quad","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"22.99","total_amount":"114.95"}]
+[17-Nov-2024 11:40:32 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 36
+            [prod_name] => Silk Finish Eyeshadow Quad
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 22.99
+            [total_amount] => 114.95
+        )
+
+)
+
+[17-Nov-2024 11:40:32 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 11:51:05 Europe/Berlin] Incoming Data: {"customerName":"Vince Michael Dela Vega","customerEmail":"batman@gmail.com","orders":[{"userId":11,"prodId":"31","productName":"Batmobile","orderQuantity":2,"sellingPrice":232,"orderStocks":"In Stock"},{"userId":11,"prodId":"32","productName":"Motor","orderQuantity":2,"sellingPrice":2500,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:51:05 Europe/Berlin] User ID: 11
+[17-Nov-2024 11:51:05 Europe/Berlin] Order Data: {"userId":11,"prodId":"31","productName":"Batmobile","orderQuantity":2,"sellingPrice":232,"orderStocks":"In Stock"}
+[17-Nov-2024 11:51:05 Europe/Berlin] Order Data: {"userId":11,"prodId":"32","productName":"Motor","orderQuantity":2,"sellingPrice":2500,"orderStocks":"In Stock"}
+[17-Nov-2024 11:51:05 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:52:59 Europe/Berlin] Incoming Data: {"customerName":"Vince Michael Dela Vega","customerEmail":"vmdelavega@gmail.com","orders":[{"userId":11,"prodId":"31","productName":"Batmobile","orderQuantity":2,"sellingPrice":232,"orderStocks":"In Stock"},{"userId":11,"prodId":"32","productName":"Motor","orderQuantity":2,"sellingPrice":2500,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:52:59 Europe/Berlin] User ID: 11
+[17-Nov-2024 11:52:59 Europe/Berlin] Order Data: {"userId":11,"prodId":"31","productName":"Batmobile","orderQuantity":2,"sellingPrice":232,"orderStocks":"In Stock"}
+[17-Nov-2024 11:52:59 Europe/Berlin] Order Data: {"userId":11,"prodId":"32","productName":"Motor","orderQuantity":2,"sellingPrice":2500,"orderStocks":"In Stock"}
+[17-Nov-2024 11:52:59 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 11:58:16 Europe/Berlin] Incoming Data: {"customerName":"Vince Michael Dela Vega","customerEmail":"batman@gmail.com","orders":[{"userId":11,"prodId":"31","productName":"Batmobile","orderQuantity":5,"sellingPrice":232,"orderStocks":"In Stock"},{"userId":11,"prodId":"32","productName":"Motor","orderQuantity":2,"sellingPrice":2500,"orderStocks":"In Stock"}]}
+[17-Nov-2024 11:58:16 Europe/Berlin] User ID: 11
+[17-Nov-2024 11:58:16 Europe/Berlin] Order Data: {"userId":11,"prodId":"31","productName":"Batmobile","orderQuantity":5,"sellingPrice":232,"orderStocks":"In Stock"}
+[17-Nov-2024 11:58:16 Europe/Berlin] Order Data: {"userId":11,"prodId":"32","productName":"Motor","orderQuantity":2,"sellingPrice":2500,"orderStocks":"In Stock"}
+[17-Nov-2024 11:58:16 Europe/Berlin] Orders saved successfully.
+[17-Nov-2024 12:03:27 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 12:03:27 Europe/Berlin] Database connection successful
+[17-Nov-2024 12:03:27 Europe/Berlin] User ID: 11
+[17-Nov-2024 12:03:27 Europe/Berlin] Received input: [{"prod_ID":"31","prod_name":"Batmobile","order_quantity":"2","customerName":"batman","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"232","total_amount":"464.00"}]
+[17-Nov-2024 12:03:27 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 31
+            [prod_name] => Batmobile
+            [order_quantity] => 2
+            [customerName] => batman
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 232
+            [total_amount] => 464.00
+        )
+
+)
+
+[17-Nov-2024 12:03:27 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 12:03:59 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 12:03:59 Europe/Berlin] Database connection successful
+[17-Nov-2024 12:03:59 Europe/Berlin] User ID: 11
+[17-Nov-2024 12:03:59 Europe/Berlin] Received input: [{"prod_ID":"31","prod_name":"Batmobile","order_quantity":"10","customerName":"bruce wayne","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"232","total_amount":"2320.00"}]
+[17-Nov-2024 12:03:59 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 31
+            [prod_name] => Batmobile
+            [order_quantity] => 10
+            [customerName] => bruce wayne
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 232
+            [total_amount] => 2320.00
+        )
+
+)
+
+[17-Nov-2024 12:03:59 Europe/Berlin] Order inserted successfully
+[17-Nov-2024 12:04:33 Europe/Berlin] save_orders.php script started
+[17-Nov-2024 12:04:33 Europe/Berlin] Database connection successful
+[17-Nov-2024 12:04:33 Europe/Berlin] User ID: 11
+[17-Nov-2024 12:04:33 Europe/Berlin] Received input: [{"prod_ID":"31","prod_name":"Batmobile","order_quantity":"1","customerName":"bruce wayne","customerEmail":"bruce@gmail.com","userId":"123","selling_price":"232","total_amount":"232.00"}]
+[17-Nov-2024 12:04:33 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 31
+            [prod_name] => Batmobile
+            [order_quantity] => 1
+            [customerName] => bruce wayne
+            [customerEmail] => bruce@gmail.com
+            [userId] => 123
+            [selling_price] => 232
+            [total_amount] => 232.00
+        )
+
+)
+
+[17-Nov-2024 12:04:33 Europe/Berlin] Order inserted successfully
+[18-Nov-2024 07:32:50 Europe/Berlin] save_orders.php script started
+[18-Nov-2024 07:32:50 Europe/Berlin] Database connection successful
+[18-Nov-2024 07:32:50 Europe/Berlin] User ID: 9
+[18-Nov-2024 07:32:50 Europe/Berlin] Received input: [{"prod_ID":"32","prod_name":"Motor","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"2500","total_amount":"12500.00"}]
+[18-Nov-2024 07:32:50 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 32
+            [prod_name] => Motor
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 2500
+            [total_amount] => 12500.00
+        )
+
+)
+
+[18-Nov-2024 07:32:50 Europe/Berlin] Order inserted successfully
+[18-Nov-2024 09:10:20 Europe/Berlin] Incoming Data: {"customerName":"rhaleigh","customerEmail":"rhaleighp@gmail.com","orders":[{"userId":11,"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":5,"sellingPrice":15.99,"orderStocks":"In Stock"}]}
+[18-Nov-2024 09:10:20 Europe/Berlin] User ID: 9
+[18-Nov-2024 09:10:20 Europe/Berlin] Order Data: {"userId":11,"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":5,"sellingPrice":15.99,"orderStocks":"In Stock"}
+[18-Nov-2024 09:10:20 Europe/Berlin] Orders saved successfully.
+[19-Nov-2024 01:36:59 Europe/Berlin] save_orders.php script started
+[19-Nov-2024 01:36:59 Europe/Berlin] Database connection successful
+[19-Nov-2024 01:36:59 Europe/Berlin] User ID: 9
+[19-Nov-2024 01:36:59 Europe/Berlin] Received input: [{"prod_ID":"33","prod_name":"Radiant Glow Foundation","order_quantity":"5","customerName":"rhaleigh","customerEmail":"rhaleigh@gmail.com","userId":"123","selling_price":"29","total_amount":"145.00"}]
+[19-Nov-2024 01:36:59 Europe/Berlin] Decoded data: Array
+(
+    [0] => Array
+        (
+            [prod_ID] => 33
+            [prod_name] => Radiant Glow Foundation
+            [order_quantity] => 5
+            [customerName] => rhaleigh
+            [customerEmail] => rhaleigh@gmail.com
+            [userId] => 123
+            [selling_price] => 29
+            [total_amount] => 145.00
+        )
+
+)
+
+[19-Nov-2024 01:36:59 Europe/Berlin] Order inserted successfully
+[19-Nov-2024 01:37:28 Europe/Berlin] Incoming Data: {"customerName":"shawn","customerEmail":"ajfa@gmail.com","orders":[{"userId":11,"prodId":"32","productName":"Motor","orderQuantity":2,"sellingPrice":2500,"orderStocks":"In Stock"},{"userId":11,"prodId":"33","productName":"Radiant Glow Foundation","orderQuantity":5,"sellingPrice":29,"orderStocks":"In Stock"}]}
+[19-Nov-2024 01:37:28 Europe/Berlin] User ID: 9
+[19-Nov-2024 01:37:28 Europe/Berlin] Order Data: {"userId":11,"prodId":"32","productName":"Motor","orderQuantity":2,"sellingPrice":2500,"orderStocks":"In Stock"}
+[19-Nov-2024 01:37:28 Europe/Berlin] Order Data: {"userId":11,"prodId":"33","productName":"Radiant Glow Foundation","orderQuantity":5,"sellingPrice":29,"orderStocks":"In Stock"}
+[19-Nov-2024 01:37:28 Europe/Berlin] Orders saved successfully.
+[19-Nov-2024 07:20:54 Europe/Berlin] Incoming Data: {"customerName":"Clark Kent","customerEmail":"supe@gmail.com","orders":[{"userId":11,"prodId":"60","productName":"Nourishing Lip Balm","orderQuantity":25,"sellingPrice":9.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"61","productName":"Ultimate Brow Gel","orderQuantity":25,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"62","productName":"Refreshing Makeup Remover Wipes","orderQuantity":25,"sellingPrice":8.99,"orderStocks":"In Stock"}]}
+[19-Nov-2024 07:20:54 Europe/Berlin] User ID: 15
+[19-Nov-2024 07:20:54 Europe/Berlin] Order Data: {"userId":11,"prodId":"60","productName":"Nourishing Lip Balm","orderQuantity":25,"sellingPrice":9.99,"orderStocks":"In Stock"}
+[19-Nov-2024 07:20:54 Europe/Berlin] Order Data: {"userId":11,"prodId":"61","productName":"Ultimate Brow Gel","orderQuantity":25,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[19-Nov-2024 07:20:54 Europe/Berlin] Order Data: {"userId":11,"prodId":"62","productName":"Refreshing Makeup Remover Wipes","orderQuantity":25,"sellingPrice":8.99,"orderStocks":"In Stock"}
+[19-Nov-2024 07:20:54 Europe/Berlin] Orders saved successfully.
+[19-Nov-2024 08:05:52 Europe/Berlin] Incoming Data: {"customerName":"Vince Michael Dela Vega","customerEmail":"h2@gmail.com","orders":[{"userId":11,"prodId":"32","productName":"Motor","orderQuantity":12,"sellingPrice":2500,"orderStocks":"In Stock"},{"userId":11,"prodId":"33","productName":"Radiant Glow Foundation","orderQuantity":12,"sellingPrice":29,"orderStocks":"In Stock"},{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":12,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":12,"sellingPrice":24.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"36","productName":"Silk Finish Eyeshadow Quad","orderQuantity":1,"sellingPrice":22.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":1,"sellingPrice":15.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"38","productName":"Long-Lasting Eyeliner Pen","orderQuantity":1,"sellingPrice":12.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"39","productName":"Flawless Concealer Stick","orderQuantity":1,"sellingPrice":17.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":1,"sellingPrice":9.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":1,"sellingPrice":8,"orderStocks":"In Stock"},{"userId":11,"prodId":"43","productName":"afasf","orderQuantity":1,"sellingPrice":200,"orderStocks":"In Stock"},{"userId":11,"prodId":"44","productName":"SFA","orderQuantity":1,"sellingPrice":231,"orderStocks":"In Stock"},{"userId":11,"prodId":"45","productName":"DFSF","orderQuantity":1,"sellingPrice":241,"orderStocks":"In Stock"},{"userId":11,"prodId":"46","productName":"Radiant Glow Foundation","orderQuantity":1,"sellingPrice":29.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"47","productName":"Velvet Matte Lipstick","orderQuantity":1,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"48","productName":"Luminous Highlighter Palette","orderQuantity":1,"sellingPrice":24.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"49","productName":"Silk Finish Eyeshadow Quad","orderQuantity":1,"sellingPrice":22.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"50","productName":"Hydrating Face Mist","orderQuantity":1,"sellingPrice":15.99,"orderStocks":"In Stock"}]}
+[19-Nov-2024 08:05:52 Europe/Berlin] User ID: 15
+[19-Nov-2024 08:05:52 Europe/Berlin] Order Data: {"userId":11,"prodId":"32","productName":"Motor","orderQuantity":12,"sellingPrice":2500,"orderStocks":"In Stock"}
+[19-Nov-2024 08:05:52 Europe/Berlin] Insufficient stock for product: 32, Available: 4, Ordered: 12
+[19-Nov-2024 08:05:52 Europe/Berlin] Error during transaction: Insufficient stock for product: 32
+[19-Nov-2024 08:06:04 Europe/Berlin] Incoming Data: {"customerName":"Vince Michael Dela Vega","customerEmail":"h2@gmail.com","orders":[{"userId":11,"prodId":"32","productName":"Motor","orderQuantity":1,"sellingPrice":2500,"orderStocks":"In Stock"},{"userId":11,"prodId":"33","productName":"Radiant Glow Foundation","orderQuantity":1,"sellingPrice":29,"orderStocks":"In Stock"},{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":1,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":1,"sellingPrice":24.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"36","productName":"Silk Finish Eyeshadow Quad","orderQuantity":1,"sellingPrice":22.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":1,"sellingPrice":15.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"38","productName":"Long-Lasting Eyeliner Pen","orderQuantity":1,"sellingPrice":12.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"39","productName":"Flawless Concealer Stick","orderQuantity":1,"sellingPrice":17.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":1,"sellingPrice":9.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":1,"sellingPrice":8,"orderStocks":"In Stock"},{"userId":11,"prodId":"43","productName":"afasf","orderQuantity":1,"sellingPrice":200,"orderStocks":"In Stock"},{"userId":11,"prodId":"44","productName":"SFA","orderQuantity":1,"sellingPrice":231,"orderStocks":"In Stock"},{"userId":11,"prodId":"45","productName":"DFSF","orderQuantity":1,"sellingPrice":241,"orderStocks":"In Stock"},{"userId":11,"prodId":"46","productName":"Radiant Glow Foundation","orderQuantity":1,"sellingPrice":29.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"47","productName":"Velvet Matte Lipstick","orderQuantity":1,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"48","productName":"Luminous Highlighter Palette","orderQuantity":1,"sellingPrice":24.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"49","productName":"Silk Finish Eyeshadow Quad","orderQuantity":1,"sellingPrice":22.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"50","productName":"Hydrating Face Mist","orderQuantity":1,"sellingPrice":15.99,"orderStocks":"In Stock"}]}
+[19-Nov-2024 08:06:04 Europe/Berlin] User ID: 15
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"32","productName":"Motor","orderQuantity":1,"sellingPrice":2500,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"33","productName":"Radiant Glow Foundation","orderQuantity":1,"sellingPrice":29,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":1,"sellingPrice":19.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":1,"sellingPrice":24.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"36","productName":"Silk Finish Eyeshadow Quad","orderQuantity":1,"sellingPrice":22.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"37","productName":"Hydrating Face Mist","orderQuantity":1,"sellingPrice":15.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"38","productName":"Long-Lasting Eyeliner Pen","orderQuantity":1,"sellingPrice":12.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"39","productName":"Flawless Concealer Stick","orderQuantity":1,"sellingPrice":17.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"40","productName":"Nourishing Lip Balm","orderQuantity":1,"sellingPrice":9.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"41","productName":"Ultimate Brow Gel","orderQuantity":1,"sellingPrice":14.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"42","productName":"Refreshing Makeup Remover Wipes","orderQuantity":1,"sellingPrice":8,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"43","productName":"afasf","orderQuantity":1,"sellingPrice":200,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"44","productName":"SFA","orderQuantity":1,"sellingPrice":231,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"45","productName":"DFSF","orderQuantity":1,"sellingPrice":241,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"46","productName":"Radiant Glow Foundation","orderQuantity":1,"sellingPrice":29.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"47","productName":"Velvet Matte Lipstick","orderQuantity":1,"sellingPrice":19.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"48","productName":"Luminous Highlighter Palette","orderQuantity":1,"sellingPrice":24.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"49","productName":"Silk Finish Eyeshadow Quad","orderQuantity":1,"sellingPrice":22.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Order Data: {"userId":11,"prodId":"50","productName":"Hydrating Face Mist","orderQuantity":1,"sellingPrice":15.99,"orderStocks":"In Stock"}
+[19-Nov-2024 08:06:04 Europe/Berlin] Orders saved successfully.
+[22-Nov-2024 07:08:22 Europe/Berlin] Incoming Data: {"customerName":"Michael","customerEmail":"michael@gmail.com","orders":[{"userId":11,"prodId":"33","productName":"Radiant Glow Foundation","orderQuantity":25,"sellingPrice":29,"orderStocks":"In Stock"},{"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":2,"sellingPrice":19.99,"orderStocks":"In Stock"},{"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"orderStocks":"In Stock"}]}
+[22-Nov-2024 07:08:22 Europe/Berlin] User ID: 16
+[22-Nov-2024 07:08:22 Europe/Berlin] Order Data: {"userId":11,"prodId":"33","productName":"Radiant Glow Foundation","orderQuantity":25,"sellingPrice":29,"orderStocks":"In Stock"}
+[22-Nov-2024 07:08:22 Europe/Berlin] Order Data: {"userId":11,"prodId":"34","productName":"Velvet Matte Lipstick","orderQuantity":2,"sellingPrice":19.99,"orderStocks":"In Stock"}
+[22-Nov-2024 07:08:22 Europe/Berlin] Order Data: {"userId":11,"prodId":"35","productName":"Luminous Highlighter Palette","orderQuantity":10,"sellingPrice":24.99,"orderStocks":"In Stock"}
+[22-Nov-2024 07:08:22 Europe/Berlin] Orders saved successfully.
